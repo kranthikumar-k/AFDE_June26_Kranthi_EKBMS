@@ -1,0 +1,43 @@
+department,category,events,avg_session_sec
+Engineering,Training Materials,19,229.7
+Engineering,HR Policies,13,244.2
+Engineering,Infrastructure,12,273.6
+Engineering,Operations,12,272.2
+Engineering,IT Support,10,296.6
+Engineering,Finance,9,313.2
+Finance,HR Policies,15,327.5
+Finance,Finance,13,264.8
+Finance,Training Materials,12,366.5
+Finance,IT Support,10,334.7
+Finance,Infrastructure,10,247.2
+Finance,Operations,9,310.6
+HR,Operations,16,290.4
+HR,HR Policies,15,281.5
+HR,Infrastructure,14,288.8
+HR,IT Support,11,304.8
+HR,Training Materials,11,337.5
+HR,Finance,9,339.8
+IT,Operations,17,284.4
+IT,Training Materials,15,314.5
+IT,IT Support,12,277.7
+IT,Finance,11,296.5
+IT,HR Policies,8,299.9
+IT,Infrastructure,7,367.0
+Marketing,HR Policies,13,303.0
+Marketing,IT Support,13,327.6
+Marketing,Training Materials,13,313.5
+Marketing,Operations,12,360.4
+Marketing,Finance,9,406.7
+Marketing,Infrastructure,8,244.1
+Operations,IT Support,14,284.8
+Operations,Training Materials,14,336.1
+Operations,Finance,12,332.4
+Operations,HR Policies,12,328.5
+Operations,Operations,8,384.0
+Operations,Infrastructure,7,406.0
+Sales,HR Policies,18,313.9
+Sales,IT Support,15,287.5
+Sales,Finance,13,294.3
+Sales,Operations,13,337.5
+Sales,Infrastructure,9,290.3
+Sales,Training Materials,7,344.4

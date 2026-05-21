@@ -1,0 +1,393 @@
+tag,article_count,categories
+finance,16,"Finance,Training Materials"
+training,14,Training Materials
+compliance,12,"Finance,HR Policies,Infrastructure,Training Materials"
+security,8,"IT Support,Infrastructure,Operations,Training Materials"
+sop,7,"Finance,Operations"
+policy,6,"Finance,Operations"
+network,6,"IT Support,Infrastructure"
+sla,5,Operations
+reporting,5,"Finance,IT Support,Training Materials"
+onboarding,5,"Finance,HR Policies,IT Support,Operations,Training Materials"
+mandatory,5,Training Materials
+management,4,"Finance,Operations,Training Materials"
+checklist,4,"Finance,HR Policies,Operations"
+vendor,4,"Finance,Operations"
+expense,4,"Finance,HR Policies"
+new-employee,3,"HR Policies,IT Support,Training Materials"
+microsoft-365,3,"IT Support,Training Materials"
+itil,3,Operations
+cloud,3,"IT Support,Infrastructure"
+process,3,Operations
+laptop,3,IT Support
+soft-skills,3,Training Materials
+backup,3,"IT Support,Infrastructure"
+teams,3,"IT Support,Training Materials"
+troubleshooting,3,"IT Support,Infrastructure"
+hardware,3,IT Support
+hr,3,"Finance,Operations,Training Materials"
+outlook,3,"IT Support,Operations,Training Materials"
+performance,3,"HR Policies,IT Support,Infrastructure"
+windows,3,IT Support
+governance,3,"Infrastructure,Operations"
+remote-work,2,HR Policies
+remote-access,2,IT Support
+sharepoint,2,"IT Support,Training Materials"
+servicedesk,2,"IT Support,Operations"
+scrum,2,Training Materials
+server,2,Infrastructure
+storage,2,"IT Support,Infrastructure"
+statutory,2,"Finance,HR Policies"
+travel,2,"Finance,HR Policies"
+sync,2,IT Support
+tax,2,Finance
+tds,2,Finance
+agile,2,Training Materials
+active-directory,2,"IT Support,Infrastructure"
+reimbursement,2,"Finance,HR Policies"
+recovery,2,"IT Support,Infrastructure"
+awareness,2,Training Materials
+azure,2,Infrastructure
+phishing,2,"IT Support,Training Materials"
+payroll,2,Finance
+mfa,2,IT Support
+offboarding,2,"HR Policies,Operations"
+communication,2,Training Materials
+request,2,IT Support
+product,2,Training Materials
+quality,2,Operations
+posh,2,HR Policies
+procurement,2,"Finance,Operations"
+close,2,Finance
+cisco,2,Infrastructure
+controls,2,Finance
+change-management,2,"Infrastructure,Operations"
+itsm,2,Operations
+microsoft,2,IT Support
+leave,2,HR Policies
+installation,2,IT Support
+hiring,2,HR Policies
+harassment,2,HR Policies
+dei,2,"HR Policies,Training Materials"
+firewall,2,Infrastructure
+devops,2,Infrastructure
+india,2,Finance
+leadership,2,Training Materials
+inclusion,2,"HR Policies,Training Materials"
+escalation,2,"Infrastructure,Operations"
+gdpr,2,"HR Policies,Training Materials"
+contract,2,"HR Policies,Operations"
+ethics,2,"HR Policies,Training Materials"
+disciplinary,2,HR Policies
+diversity,2,"HR Policies,Training Materials"
+exit,2,"HR Policies,Operations"
+facilities,2,Operations
+data-privacy,2,"HR Policies,Training Materials"
+email,2,IT Support
+attendance,2,HR Policies
+approval,2,"Finance,IT Support"
+visitor,2,Operations
+vlan,2,Infrastructure
+access,2,"IT Support,Operations"
+802.1x,2,"IT Support,Infrastructure"
+ad,1,Infrastructure
+2fa,1,IT Support
+access-control,1,Operations
+account,1,IT Support
+accounting,1,Finance
+accounts-payable,1,Finance
+virtual-machine,1,Infrastructure
+video-conferencing,1,IT Support
+version,1,Operations
+user-management,1,Infrastructure
+uptime,1,Infrastructure
+ubuntu,1,Infrastructure
+wifi,1,IT Support
+ssl,1,Infrastructure
+stress,1,Training Materials
+switch,1,Infrastructure
+badge,1,Operations
+bcp,1,Operations
+beginners,1,Training Materials
+benefits,1,HR Policies
+bgv,1,HR Policies
+bitlocker,1,IT Support
+bonus,1,HR Policies
+booking,1,Operations
+brm,1,Operations
+testing,1,Operations
+time-management,1,Training Materials
+tls,1,Infrastructure
+treasury,1,Finance
+fema,1,Finance
+filing,1,Finance
+disaster,1,Operations
+disaster-recovery,1,Infrastructure
+disbursement,1,Finance
+discrimination,1,HR Policies
+dns,1,Infrastructure
+docker,1,Infrastructure
+document-control,1,Operations
+domain,1,Infrastructure
+driver,1,IT Support
+ec2,1,Infrastructure
+emergency,1,Training Materials
+encryption,1,IT Support
+enrollment,1,IT Support
+culture,1,Training Materials
+forecasting,1,Finance
+foreign-currency,1,Finance
+forex,1,Finance
+form-26q,1,Finance
+freelance,1,HR Policies
+fulfillment,1,Operations
+github-actions,1,Infrastructure
+equity,1,HR Policies
+erp,1,HR Policies
+esop,1,HR Policies
+evacuation,1,Training Materials
+excel,1,Training Materials
+exchange,1,IT Support
+far,1,Finance
+features,1,Training Materials
+feedback,1,Training Materials
+flexi-time,1,HR Policies
+fnf,1,HR Policies
+forecast,1,Infrastructure
+database,1,Infrastructure
+deduction,1,Finance
+delegation,1,Finance
+deleted-files,1,IT Support
+departments,1,Operations
+depreciation,1,Finance
+development,1,Training Materials
+conference,1,Operations
+confidential,1,Operations
+confirmation,1,HR Policies
+contacts,1,Operations
+containers,1,Infrastructure
+continuity,1,Operations
+iso,1,Operations
+it-services,1,Operations
+grafana,1,Infrastructure
+gratuity,1,HR Policies
+grievance,1,HR Policies
+gst,1,Finance
+handling,1,Operations
+health-insurance,1,HR Policies
+helpdesk,1,Operations
+hr-audit,1,HR Policies
+hr-policy,1,HR Policies
+https,1,Infrastructure
+hybrid,1,HR Policies
+iam,1,Infrastructure
+fire-safety,1,Training Materials
+fixed-assets,1,Finance
+kpi,1,HR Policies
+kra,1,HR Policies
+kubernetes,1,Infrastructure
+launch,1,Training Materials
+ldap,1,Infrastructure
+icc,1,HR Policies
+incident-management,1,Operations
+incident-response,1,Infrastructure
+induction,1,Training Materials
+infrastructure,1,Infrastructure
+internal-audit,1,Finance
+internship,1,HR Policies
+intune,1,IT Support
+inventory,1,IT Support
+invoice,1,Finance
+iops,1,Infrastructure
+k8s,1,Infrastructure
+kanban,1,Training Materials
+kickoff,1,Operations
+contractor,1,Operations
+corporate,1,IT Support
+corporate-card,1,Finance
+cost-center,1,Finance
+cpu,1,IT Support
+crash,1,IT Support
+credit-card,1,Finance
+crm,1,Training Materials
+certificate,1,Infrastructure
+ci-cd,1,Infrastructure
+cisco-anyconnect,1,IT Support
+knowledge,1,Training Materials
+knowledge-base,1,Operations
+network-access,1,Infrastructure
+network-printer,1,IT Support
+lifecycle,1,Operations
+linux,1,Infrastructure
+liquidity,1,Finance
+loan,1,Finance
+maintenance,1,Operations
+manager,1,Training Materials
+maternity,1,HR Policies
+matrix,1,Operations
+mdm,1,IT Support
+meeting,1,IT Support
+meeting-room,1,Operations
+mental-health,1,Training Materials
+it-setup,1,IT Support
+job-sharing,1,HR Policies
+outage,1,Infrastructure
+overtime,1,HR Policies
+p1,1,Infrastructure
+palo-alto,1,Infrastructure
+parental,1,HR Policies
+part-time,1,HR Policies
+minutes,1,Operations
+mis,1,Finance
+misconduct,1,HR Policies
+mobile,1,IT Support
+monitoring,1,Infrastructure
+month-end,1,Finance
+mysql,1,Infrastructure
+nac,1,Infrastructure
+nas,1,Infrastructure
+netapp,1,Infrastructure
+byod,1,IT Support
+cab,1,Operations
+permissions,1,IT Support
+personal-data,1,HR Policies
+petty-cash,1,Finance
+pf-esi,1,Finance
+physical-security,1,Operations
+pip,1,HR Policies
+pipeline,1,Infrastructure
+notice-period,1,HR Policies
+nslookup,1,Infrastructure
+office,1,Operations
+onedrive,1,IT Support
+opex,1,Finance
+orientation,1,Training Materials
+ost,1,IT Support
+patch-management,1,Infrastructure
+paternity,1,HR Policies
+payment,1,Finance
+payment-terms,1,Finance
+people-management,1,Training Materials
+coaching,1,Training Materials
+code-of-conduct,1,HR Policies
+collaboration,1,IT Support
+commvault,1,Infrastructure
+comp-off,1,HR Policies
+compensatory-leave,1,HR Policies
+bsod,1,IT Support
+budget,1,Finance
+business-continuity,1,Operations
+business-review,1,Operations
+business-travel,1,HR Policies
+rbac,1,Infrastructure
+pivot-tables,1,Training Materials
+plan,1,Operations
+planning,1,Finance
+pmo,1,Operations
+pmp,1,Training Materials
+pms,1,HR Policies
+pomodoro,1,Training Materials
+postgresql,1,Infrastructure
+power-bi,1,Training Materials
+presentation,1,Training Materials
+printer,1,IT Support
+probation,1,HR Policies
+problem-management,1,Operations
+procedure,1,Operations
+password,1,IT Support
+referral,1,HR Policies
+remote-desktop,1,IT Support
+renewal,1,Infrastructure
+reset,1,IT Support
+resignation,1,HR Policies
+productivity,1,Training Materials
+profit-center,1,Finance
+programming,1,Training Materials
+project,1,Operations
+project-management,1,Training Materials
+provisioning,1,Infrastructure
+pto,1,HR Policies
+purchase-order,1,Operations
+python,1,Training Materials
+qa,1,Operations
+quarter-end,1,Finance
+automation,1,Infrastructure
+aws,1,Infrastructure
+s3,1,Infrastructure
+safety,1,Training Materials
+salary,1,Finance
+salary-advance,1,Finance
+sales,1,Training Materials
+salesforce,1,Training Materials
+san,1,Infrastructure
+sap,1,Finance
+scaling,1,Infrastructure
+rbi,1,Finance
+rca,1,Operations
+rdp,1,IT Support
+recruitment,1,HR Policies
+recycle-bin,1,IT Support
+rfq,1,Operations
+root-cause,1,Operations
+rpo,1,Infrastructure
+rto,1,Infrastructure
+runbook,1,Infrastructure
+calendar,1,Finance
+capacity-planning,1,Infrastructure
+capex,1,Finance
+capitalization,1,Finance
+cash,1,Finance
+cash-flow,1,Finance
+catalog,1,Operations
+cctv,1,Operations
+centos,1,Infrastructure
+authenticator,1,IT Support
+authority,1,Finance
+tagging,1,Infrastructure
+talent-acquisition,1,HR Policies
+templates,1,Finance
+temporary-staff,1,HR Policies
+termination,1,HR Policies
+sccm,1,Infrastructure
+schedule,1,Infrastructure
+segmentation,1,Infrastructure
+service-catalog,1,Operations
+service-request,1,Operations
+slow,1,IT Support
+social-engineering,1,IT Support
+software,1,IT Support
+solarwinds,1,Infrastructure
+review,1,Operations
+rfcchange,1,Operations
+wfh,1,HR Policies
+administration,1,Infrastructure
+advanced,1,Training Materials
+agenda,1,Operations
+zoom,1,IT Support
+alerting,1,Infrastructure
+analytics,1,Training Materials
+windows-server,1,Infrastructure
+windows-update,1,Infrastructure
+wireless,1,IT Support
+workflow,1,Operations
+workplace-safety,1,HR Policies
+workshop,1,Training Materials
+writing,1,Training Materials
+year-end,1,Finance
+sprint,1,Training Materials
+customer-service,1,Training Materials
+data-analysis,1,Training Materials
+data-classification,1,Operations
+data-recovery,1,IT Support
+data-visualization,1,Training Materials
+annual-leave,1,HR Policies
+anti-bribery,1,Training Materials
+appraisal,1,HR Policies
+architecture,1,Infrastructure
+article,1,Operations
+asset-management,1,IT Support
+audio,1,IT Support
+vmware,1,Infrastructure
+vpn,1,IT Support
+well-being,1,Training Materials
+wellness,1,Training Materials

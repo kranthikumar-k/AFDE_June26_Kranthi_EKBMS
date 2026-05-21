@@ -1,0 +1,1962 @@
+[
+  {
+    "tag":"finance",
+    "article_count":16,
+    "categories":"Finance,Training Materials"
+  },
+  {
+    "tag":"training",
+    "article_count":14,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"compliance",
+    "article_count":12,
+    "categories":"Finance,HR Policies,Infrastructure,Training Materials"
+  },
+  {
+    "tag":"security",
+    "article_count":8,
+    "categories":"IT Support,Infrastructure,Operations,Training Materials"
+  },
+  {
+    "tag":"sop",
+    "article_count":7,
+    "categories":"Finance,Operations"
+  },
+  {
+    "tag":"policy",
+    "article_count":6,
+    "categories":"Finance,Operations"
+  },
+  {
+    "tag":"network",
+    "article_count":6,
+    "categories":"IT Support,Infrastructure"
+  },
+  {
+    "tag":"sla",
+    "article_count":5,
+    "categories":"Operations"
+  },
+  {
+    "tag":"reporting",
+    "article_count":5,
+    "categories":"Finance,IT Support,Training Materials"
+  },
+  {
+    "tag":"onboarding",
+    "article_count":5,
+    "categories":"Finance,HR Policies,IT Support,Operations,Training Materials"
+  },
+  {
+    "tag":"mandatory",
+    "article_count":5,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"management",
+    "article_count":4,
+    "categories":"Finance,Operations,Training Materials"
+  },
+  {
+    "tag":"checklist",
+    "article_count":4,
+    "categories":"Finance,HR Policies,Operations"
+  },
+  {
+    "tag":"vendor",
+    "article_count":4,
+    "categories":"Finance,Operations"
+  },
+  {
+    "tag":"expense",
+    "article_count":4,
+    "categories":"Finance,HR Policies"
+  },
+  {
+    "tag":"new-employee",
+    "article_count":3,
+    "categories":"HR Policies,IT Support,Training Materials"
+  },
+  {
+    "tag":"microsoft-365",
+    "article_count":3,
+    "categories":"IT Support,Training Materials"
+  },
+  {
+    "tag":"itil",
+    "article_count":3,
+    "categories":"Operations"
+  },
+  {
+    "tag":"cloud",
+    "article_count":3,
+    "categories":"IT Support,Infrastructure"
+  },
+  {
+    "tag":"process",
+    "article_count":3,
+    "categories":"Operations"
+  },
+  {
+    "tag":"laptop",
+    "article_count":3,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"soft-skills",
+    "article_count":3,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"backup",
+    "article_count":3,
+    "categories":"IT Support,Infrastructure"
+  },
+  {
+    "tag":"teams",
+    "article_count":3,
+    "categories":"IT Support,Training Materials"
+  },
+  {
+    "tag":"troubleshooting",
+    "article_count":3,
+    "categories":"IT Support,Infrastructure"
+  },
+  {
+    "tag":"hardware",
+    "article_count":3,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"hr",
+    "article_count":3,
+    "categories":"Finance,Operations,Training Materials"
+  },
+  {
+    "tag":"outlook",
+    "article_count":3,
+    "categories":"IT Support,Operations,Training Materials"
+  },
+  {
+    "tag":"performance",
+    "article_count":3,
+    "categories":"HR Policies,IT Support,Infrastructure"
+  },
+  {
+    "tag":"windows",
+    "article_count":3,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"governance",
+    "article_count":3,
+    "categories":"Infrastructure,Operations"
+  },
+  {
+    "tag":"remote-work",
+    "article_count":2,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"remote-access",
+    "article_count":2,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"sharepoint",
+    "article_count":2,
+    "categories":"IT Support,Training Materials"
+  },
+  {
+    "tag":"servicedesk",
+    "article_count":2,
+    "categories":"IT Support,Operations"
+  },
+  {
+    "tag":"scrum",
+    "article_count":2,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"server",
+    "article_count":2,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"storage",
+    "article_count":2,
+    "categories":"IT Support,Infrastructure"
+  },
+  {
+    "tag":"statutory",
+    "article_count":2,
+    "categories":"Finance,HR Policies"
+  },
+  {
+    "tag":"travel",
+    "article_count":2,
+    "categories":"Finance,HR Policies"
+  },
+  {
+    "tag":"sync",
+    "article_count":2,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"tax",
+    "article_count":2,
+    "categories":"Finance"
+  },
+  {
+    "tag":"tds",
+    "article_count":2,
+    "categories":"Finance"
+  },
+  {
+    "tag":"agile",
+    "article_count":2,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"active-directory",
+    "article_count":2,
+    "categories":"IT Support,Infrastructure"
+  },
+  {
+    "tag":"reimbursement",
+    "article_count":2,
+    "categories":"Finance,HR Policies"
+  },
+  {
+    "tag":"recovery",
+    "article_count":2,
+    "categories":"IT Support,Infrastructure"
+  },
+  {
+    "tag":"awareness",
+    "article_count":2,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"azure",
+    "article_count":2,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"phishing",
+    "article_count":2,
+    "categories":"IT Support,Training Materials"
+  },
+  {
+    "tag":"payroll",
+    "article_count":2,
+    "categories":"Finance"
+  },
+  {
+    "tag":"mfa",
+    "article_count":2,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"offboarding",
+    "article_count":2,
+    "categories":"HR Policies,Operations"
+  },
+  {
+    "tag":"communication",
+    "article_count":2,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"request",
+    "article_count":2,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"product",
+    "article_count":2,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"quality",
+    "article_count":2,
+    "categories":"Operations"
+  },
+  {
+    "tag":"posh",
+    "article_count":2,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"procurement",
+    "article_count":2,
+    "categories":"Finance,Operations"
+  },
+  {
+    "tag":"close",
+    "article_count":2,
+    "categories":"Finance"
+  },
+  {
+    "tag":"cisco",
+    "article_count":2,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"controls",
+    "article_count":2,
+    "categories":"Finance"
+  },
+  {
+    "tag":"change-management",
+    "article_count":2,
+    "categories":"Infrastructure,Operations"
+  },
+  {
+    "tag":"itsm",
+    "article_count":2,
+    "categories":"Operations"
+  },
+  {
+    "tag":"microsoft",
+    "article_count":2,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"leave",
+    "article_count":2,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"installation",
+    "article_count":2,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"hiring",
+    "article_count":2,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"harassment",
+    "article_count":2,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"dei",
+    "article_count":2,
+    "categories":"HR Policies,Training Materials"
+  },
+  {
+    "tag":"firewall",
+    "article_count":2,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"devops",
+    "article_count":2,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"india",
+    "article_count":2,
+    "categories":"Finance"
+  },
+  {
+    "tag":"leadership",
+    "article_count":2,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"inclusion",
+    "article_count":2,
+    "categories":"HR Policies,Training Materials"
+  },
+  {
+    "tag":"escalation",
+    "article_count":2,
+    "categories":"Infrastructure,Operations"
+  },
+  {
+    "tag":"gdpr",
+    "article_count":2,
+    "categories":"HR Policies,Training Materials"
+  },
+  {
+    "tag":"contract",
+    "article_count":2,
+    "categories":"HR Policies,Operations"
+  },
+  {
+    "tag":"ethics",
+    "article_count":2,
+    "categories":"HR Policies,Training Materials"
+  },
+  {
+    "tag":"disciplinary",
+    "article_count":2,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"diversity",
+    "article_count":2,
+    "categories":"HR Policies,Training Materials"
+  },
+  {
+    "tag":"exit",
+    "article_count":2,
+    "categories":"HR Policies,Operations"
+  },
+  {
+    "tag":"facilities",
+    "article_count":2,
+    "categories":"Operations"
+  },
+  {
+    "tag":"data-privacy",
+    "article_count":2,
+    "categories":"HR Policies,Training Materials"
+  },
+  {
+    "tag":"email",
+    "article_count":2,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"attendance",
+    "article_count":2,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"approval",
+    "article_count":2,
+    "categories":"Finance,IT Support"
+  },
+  {
+    "tag":"visitor",
+    "article_count":2,
+    "categories":"Operations"
+  },
+  {
+    "tag":"vlan",
+    "article_count":2,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"access",
+    "article_count":2,
+    "categories":"IT Support,Operations"
+  },
+  {
+    "tag":"802.1x",
+    "article_count":2,
+    "categories":"IT Support,Infrastructure"
+  },
+  {
+    "tag":"ad",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"2fa",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"access-control",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"account",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"accounting",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"accounts-payable",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"virtual-machine",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"video-conferencing",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"version",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"user-management",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"uptime",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"ubuntu",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"wifi",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"ssl",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"stress",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"switch",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"badge",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"bcp",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"beginners",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"benefits",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"bgv",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"bitlocker",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"bonus",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"booking",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"brm",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"testing",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"time-management",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"tls",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"treasury",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"fema",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"filing",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"disaster",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"disaster-recovery",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"disbursement",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"discrimination",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"dns",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"docker",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"document-control",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"domain",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"driver",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"ec2",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"emergency",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"encryption",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"enrollment",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"culture",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"forecasting",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"foreign-currency",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"forex",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"form-26q",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"freelance",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"fulfillment",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"github-actions",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"equity",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"erp",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"esop",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"evacuation",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"excel",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"exchange",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"far",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"features",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"feedback",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"flexi-time",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"fnf",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"forecast",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"database",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"deduction",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"delegation",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"deleted-files",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"departments",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"depreciation",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"development",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"conference",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"confidential",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"confirmation",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"contacts",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"containers",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"continuity",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"iso",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"it-services",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"grafana",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"gratuity",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"grievance",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"gst",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"handling",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"health-insurance",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"helpdesk",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"hr-audit",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"hr-policy",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"https",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"hybrid",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"iam",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"fire-safety",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"fixed-assets",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"kpi",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"kra",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"kubernetes",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"launch",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"ldap",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"icc",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"incident-management",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"incident-response",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"induction",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"infrastructure",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"internal-audit",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"internship",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"intune",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"inventory",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"invoice",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"iops",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"k8s",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"kanban",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"kickoff",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"contractor",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"corporate",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"corporate-card",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"cost-center",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"cpu",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"crash",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"credit-card",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"crm",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"certificate",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"ci-cd",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"cisco-anyconnect",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"knowledge",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"knowledge-base",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"network-access",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"network-printer",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"lifecycle",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"linux",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"liquidity",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"loan",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"maintenance",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"manager",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"maternity",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"matrix",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"mdm",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"meeting",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"meeting-room",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"mental-health",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"it-setup",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"job-sharing",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"outage",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"overtime",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"p1",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"palo-alto",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"parental",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"part-time",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"minutes",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"mis",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"misconduct",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"mobile",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"monitoring",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"month-end",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"mysql",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"nac",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"nas",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"netapp",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"byod",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"cab",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"permissions",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"personal-data",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"petty-cash",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"pf-esi",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"physical-security",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"pip",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"pipeline",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"notice-period",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"nslookup",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"office",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"onedrive",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"opex",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"orientation",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"ost",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"patch-management",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"paternity",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"payment",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"payment-terms",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"people-management",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"coaching",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"code-of-conduct",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"collaboration",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"commvault",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"comp-off",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"compensatory-leave",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"bsod",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"budget",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"business-continuity",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"business-review",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"business-travel",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"rbac",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"pivot-tables",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"plan",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"planning",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"pmo",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"pmp",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"pms",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"pomodoro",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"postgresql",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"power-bi",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"presentation",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"printer",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"probation",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"problem-management",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"procedure",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"password",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"referral",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"remote-desktop",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"renewal",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"reset",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"resignation",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"productivity",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"profit-center",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"programming",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"project",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"project-management",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"provisioning",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"pto",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"purchase-order",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"python",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"qa",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"quarter-end",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"automation",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"aws",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"s3",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"safety",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"salary",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"salary-advance",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"sales",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"salesforce",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"san",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"sap",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"scaling",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"rbi",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"rca",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"rdp",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"recruitment",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"recycle-bin",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"rfq",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"root-cause",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"rpo",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"rto",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"runbook",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"calendar",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"capacity-planning",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"capex",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"capitalization",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"cash",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"cash-flow",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"catalog",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"cctv",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"centos",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"authenticator",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"authority",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"tagging",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"talent-acquisition",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"templates",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"temporary-staff",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"termination",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"sccm",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"schedule",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"segmentation",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"service-catalog",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"service-request",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"slow",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"social-engineering",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"software",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"solarwinds",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"review",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"rfcchange",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"wfh",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"administration",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"advanced",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"agenda",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"zoom",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"alerting",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"analytics",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"windows-server",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"windows-update",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"wireless",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"workflow",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"workplace-safety",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"workshop",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"writing",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"year-end",
+    "article_count":1,
+    "categories":"Finance"
+  },
+  {
+    "tag":"sprint",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"customer-service",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"data-analysis",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"data-classification",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"data-recovery",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"data-visualization",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"annual-leave",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"anti-bribery",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"appraisal",
+    "article_count":1,
+    "categories":"HR Policies"
+  },
+  {
+    "tag":"architecture",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"article",
+    "article_count":1,
+    "categories":"Operations"
+  },
+  {
+    "tag":"asset-management",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"audio",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"vmware",
+    "article_count":1,
+    "categories":"Infrastructure"
+  },
+  {
+    "tag":"vpn",
+    "article_count":1,
+    "categories":"IT Support"
+  },
+  {
+    "tag":"well-being",
+    "article_count":1,
+    "categories":"Training Materials"
+  },
+  {
+    "tag":"wellness",
+    "article_count":1,
+    "categories":"Training Materials"
+  }
+]

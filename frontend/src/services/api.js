@@ -2,7 +2,7 @@ import axios from 'axios';
 import toast from 'react-hot-toast';
 
 const API = axios.create({
-  baseURL: process.env.REACT_APP_API_URL || 'http://127.0.0.1:5001/api',
+  baseURL: process.env.REACT_APP_API_URL || 'http://127.0.0.1:9000/api',
   timeout: 30000,
   headers: { 'Content-Type': 'application/json' },
 });
@@ -67,7 +67,6 @@ API.interceptors.response.use(
       }
     }
 
-    // Show toast for common errors (not 401 since we handle that above)
     if (error.response?.status !== 401) {
       const msg = error.response?.data?.message || 'Something went wrong.';
       if (error.response?.status >= 500) toast.error(`Server error: ${msg}`);
@@ -90,62 +89,72 @@ export const authAPI = {
 
 // ── Articles ─────────────────────────────────────────────────
 export const articleAPI = {
-  getAll:       (params) => API.get('/articles', { params }),
-  getOne:       (id)     => API.get(`/articles/${id}`),
-  create:       (data)   => API.post('/articles', data),
+  getAll:       (params)   => API.get('/articles', { params }),
+  getOne:       (id)       => API.get(`/articles/${id}`),
+  create:       (data)     => API.post('/articles', data),
   update:       (id, data) => API.put(`/articles/${id}`, data),
-  delete:       (id)     => API.delete(`/articles/${id}`),
-  submit:       (id)     => API.patch(`/articles/${id}/submit`),
-  getVersions:  (id)     => API.get(`/articles/${id}/versions`),
+  delete:       (id)       => API.delete(`/articles/${id}`),
+  submit:       (id)       => API.patch(`/articles/${id}/submit`),
+  getVersions:  (id)       => API.get(`/articles/${id}/versions`),
 };
 
 // ── Search ────────────────────────────────────────────────────
 export const searchAPI = {
-  search:       (params) => API.get('/search', { params }),
-  suggestions:  (q)      => API.get('/search/suggestions', { params: { q } }),
+  search:      (params) => API.get('/search', { params }),
+  suggestions: (q)      => API.get('/search/suggestions', { params: { q } }),
 };
 
 // ── Categories ────────────────────────────────────────────────
 export const categoryAPI = {
-  getAll:  ()         => API.get('/categories'),
-  create:  (data)     => API.post('/categories', data),
-  update:  (id, data) => API.put(`/categories/${id}`, data),
-  delete:  (id)       => API.delete(`/categories/${id}`),
+  getAll:  ()           => API.get('/categories'),
+  create:  (data)       => API.post('/categories', data),
+  update:  (id, data)   => API.put(`/categories/${id}`, data),
+  delete:  (id)         => API.delete(`/categories/${id}`),
 };
 
 // ── Tags ──────────────────────────────────────────────────────
 export const tagAPI = {
-  getAll:  () => API.get('/tags'),
-  delete:  (id) => API.delete(`/tags/${id}`),
+  getAll: ()   => API.get('/tags'),
+  delete: (id) => API.delete(`/tags/${id}`),
 };
 
 // ── Users ─────────────────────────────────────────────────────
 export const userAPI = {
-  getAll:       (params)    => API.get('/users', { params }),
-  getOne:       (id)        => API.get(`/users/${id}`),
-  update:       (id, data)  => API.put(`/users/${id}`, data),
-  updateRole:   (id, role_id) => API.patch(`/users/${id}/role`, { role_id }),
+  getAll:       (params)        => API.get('/users', { params }),
+  getOne:       (id)            => API.get(`/users/${id}`),
+  update:       (id, data)      => API.put(`/users/${id}`, data),
+  updateRole:   (id, role_id)   => API.patch(`/users/${id}/role`, { role_id }),
   toggleStatus: (id, is_active) => API.patch(`/users/${id}/status`, { is_active }),
-  uploadAvatar: (id, form)  => API.post(`/users/${id}/avatar`, form, { headers: { 'Content-Type': 'multipart/form-data' } }),
+  uploadAvatar: (id, form)      => API.post(`/users/${id}/avatar`, form, { headers: { 'Content-Type': 'multipart/form-data' } }),
 };
 
 // ── Approvals ─────────────────────────────────────────────────
 export const approvalAPI = {
-  getPending: (params)            => API.get('/approvals', { params }),
+  getPending: (params)               => API.get('/approvals', { params }),
   review:     (id, action, comments) => API.post(`/approvals/${id}/review`, { action, comments }),
 };
 
 // ── Files ─────────────────────────────────────────────────────
 export const fileAPI = {
-  upload:   (form)  => API.post('/files', form, { headers: { 'Content-Type': 'multipart/form-data' } }),
-  download: (id)    => API.get(`/files/${id}/download`, { responseType: 'blob' }),
-  delete:   (id)    => API.delete(`/files/${id}`),
+  upload:   (form) => API.post('/files', form, { headers: { 'Content-Type': 'multipart/form-data' } }),
+  download: (id)   => API.get(`/files/${id}/download`, { responseType: 'blob' }),
+  delete:   (id)   => API.delete(`/files/${id}`),
 };
 
-// ── Analytics ─────────────────────────────────────────────────
+// ── Analytics (Phase 1 + Phase 2) ────────────────────────────
 export const analyticsAPI = {
-  topArticles:   (params) => API.get('/analytics/top-articles', { params }),
-  searchTrends:  ()       => API.get('/analytics/search-trends'),
+  topArticles:     (params) => API.get('/analytics/top-articles', { params }),
+  searchTrends:    ()       => API.get('/analytics/search-trends'),
+  mostViewed:      (params) => API.get('/analytics/most-viewed', { params }),
+  categoryTrends:  ()       => API.get('/analytics/category-trends'),
+  searchKeywords:  ()       => API.get('/analytics/search-keywords'),
+  authorActivity:  ()       => API.get('/analytics/author-activity'),
+  monthlyTrend:    (params) => API.get('/analytics/monthly-trend', { params }),
+  tagAnalytics:    ()       => API.get('/analytics/tag-analytics'),
+  engagement:      (params) => API.get('/analytics/engagement-report', { params }),
+  departmentUsage: ()       => API.get('/analytics/department-usage'),
+  dashboard:       ()       => API.get('/analytics/dashboard'),
+  etlStatus:       ()       => API.get('/analytics/etl-status'),
 };
 
 // ── Dashboard ─────────────────────────────────────────────────
@@ -155,9 +164,9 @@ export const dashboardAPI = {
 
 // ── Comments ──────────────────────────────────────────────────
 export const commentAPI = {
-  create: (data) => API.post('/comments', data),
+  create: (data)        => API.post('/comments', data),
   update: (id, content) => API.put(`/comments/${id}`, { content }),
-  delete: (id)  => API.delete(`/comments/${id}`),
+  delete: (id)          => API.delete(`/comments/${id}`),
 };
 
 export default API;

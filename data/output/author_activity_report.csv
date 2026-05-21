@@ -1,0 +1,7 @@
+author_id,author_name,author_dept,total_articles,approved,total_views,avg_rating,avg_quality,last_activity,approval_rate_pct
+U002,Priya Mehta,HR,29,27,5799,4.26,128.77,2024-05-29,93.1
+U006,Divya Nair,HR,28,26,5358,4.19,127.1,2024-05-02,92.9
+U009,Sanjay Gupta,Infrastructure,28,22,4171,4.15,124.38,2024-06-05,78.6
+U005,Amit Joshi,IT Support,15,14,3644,4.33,129.74,2024-05-25,93.3
+U010,Meena Pillai,IT Support,10,9,3205,4.47,132.34,2024-05-25,90.0
+U012,Anjali Bose,Training,10,10,2407,4.34,123.46,2024-03-18,100.0

@@ -1,0 +1,28 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// PHASE 2 — Add these lines into your ROOT ekbms/package.json "scripts" block
+// ─────────────────────────────────────────────────────────────────────────────
+//
+// Your current package.json scripts look like:
+//
+// "scripts": {
+//   "install:all": "...",
+//   "dev": "...",
+//   "start": "..."        ← ADD A COMMA HERE, then add the 2 lines below
+// }
+//
+// Add these 2 lines:
+
+"etl:generate": "python scripts/generate_raw_dataset.py",
+"etl:run":      "python etl/jobs/run_etl.py"
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Final result should look like:
+// ─────────────────────────────────────────────────────────────────────────────
+//
+// "scripts": {
+//   "install:all":  "npm install && cd backend && npm install && cd ../frontend && npm install",
+//   "dev":          "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+//   "start":        "cd backend && npm start",
+//   "etl:generate": "python scripts/generate_raw_dataset.py",
+//   "etl:run":      "python etl/jobs/run_etl.py"
+// }

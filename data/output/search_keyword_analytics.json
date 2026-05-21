@@ -1,0 +1,177 @@
+[
+  {
+    "search_query":"backup procedure",
+    "search_count":19,
+    "unique_users":5,
+    "top_department":"IT",
+    "last_searched":"2024-04-13 16:05:00"
+  },
+  {
+    "search_query":"payroll",
+    "search_count":19,
+    "unique_users":6,
+    "top_department":"Operations",
+    "last_searched":"2024-04-12 10:07:00"
+  },
+  {
+    "search_query":"onboarding checklist",
+    "search_count":19,
+    "unique_users":6,
+    "top_department":"IT",
+    "last_searched":"2024-04-07 15:34:00"
+  },
+  {
+    "search_query":"recruitment process",
+    "search_count":18,
+    "unique_users":6,
+    "top_department":"Sales",
+    "last_searched":"2024-04-08 08:21:00"
+  },
+  {
+    "search_query":"expense reimbursement",
+    "search_count":17,
+    "unique_users":5,
+    "top_department":"IT",
+    "last_searched":"2024-04-12 11:55:00"
+  },
+  {
+    "search_query":"budget template",
+    "search_count":17,
+    "unique_users":6,
+    "top_department":"Operations",
+    "last_searched":"2024-04-13 09:05:00"
+  },
+  {
+    "search_query":"vendor invoice",
+    "search_count":16,
+    "unique_users":6,
+    "top_department":"Engineering",
+    "last_searched":"2024-04-08 16:02:00"
+  },
+  {
+    "search_query":"gst filing",
+    "search_count":14,
+    "unique_users":6,
+    "top_department":"Finance",
+    "last_searched":"2024-03-24 10:38:00"
+  },
+  {
+    "search_query":"performance review",
+    "search_count":14,
+    "unique_users":6,
+    "top_department":"Engineering",
+    "last_searched":"2024-04-11 10:04:00"
+  },
+  {
+    "search_query":"disaster recovery",
+    "search_count":13,
+    "unique_users":6,
+    "top_department":"Engineering",
+    "last_searched":"2024-04-08 10:55:00"
+  },
+  {
+    "search_query":"outlook not syncing",
+    "search_count":13,
+    "unique_users":5,
+    "top_department":"Sales",
+    "last_searched":"2024-04-12 15:18:00"
+  },
+  {
+    "search_query":"password reset",
+    "search_count":13,
+    "unique_users":5,
+    "top_department":"Engineering",
+    "last_searched":"2024-04-12 17:43:00"
+  },
+  {
+    "search_query":"appraisal",
+    "search_count":13,
+    "unique_users":6,
+    "top_department":"IT",
+    "last_searched":"2024-04-06 17:55:00"
+  },
+  {
+    "search_query":"leave policy",
+    "search_count":13,
+    "unique_users":6,
+    "top_department":"HR",
+    "last_searched":"2024-03-22 18:44:00"
+  },
+  {
+    "search_query":"wfh policy",
+    "search_count":12,
+    "unique_users":6,
+    "top_department":"Engineering",
+    "last_searched":"2024-04-04 10:42:00"
+  },
+  {
+    "search_query":"incident management",
+    "search_count":12,
+    "unique_users":5,
+    "top_department":"Engineering",
+    "last_searched":"2024-04-07 08:37:00"
+  },
+  {
+    "search_query":"server down",
+    "search_count":12,
+    "unique_users":5,
+    "top_department":"Marketing",
+    "last_searched":"2024-04-09 17:15:00"
+  },
+  {
+    "search_query":"vpn not working",
+    "search_count":12,
+    "unique_users":5,
+    "top_department":"Sales",
+    "last_searched":"2024-03-17 17:40:00"
+  },
+  {
+    "search_query":"code of conduct",
+    "search_count":11,
+    "unique_users":5,
+    "top_department":"Sales",
+    "last_searched":"2024-04-13 10:21:00"
+  },
+  {
+    "search_query":"security training",
+    "search_count":11,
+    "unique_users":6,
+    "top_department":"Marketing",
+    "last_searched":"2024-04-10 17:37:00"
+  },
+  {
+    "search_query":"mfa setup",
+    "search_count":11,
+    "unique_users":6,
+    "top_department":"HR",
+    "last_searched":"2024-04-02 12:01:00"
+  },
+  {
+    "search_query":"teams installation",
+    "search_count":11,
+    "unique_users":6,
+    "top_department":"Operations",
+    "last_searched":"2024-04-09 08:30:00"
+  },
+  {
+    "search_query":"phishing email",
+    "search_count":11,
+    "unique_users":6,
+    "top_department":"Finance",
+    "last_searched":"2024-04-13 12:03:00"
+  },
+  {
+    "search_query":"access denied",
+    "search_count":10,
+    "unique_users":5,
+    "top_department":"IT",
+    "last_searched":"2024-03-27 12:16:00"
+  },
+  {
+    "search_query":"laptop slow",
+    "search_count":10,
+    "unique_users":4,
+    "top_department":"Operations",
+    "last_searched":"2024-04-06 11:26:00"
+  }
+]

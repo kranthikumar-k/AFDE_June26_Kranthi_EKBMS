@@ -1,0 +1,21 @@
+article_id,title,category,sub_category,views,avg_rating,popularity_score,engagement_tier,author_name,updated_date,tags_str,rank
+IT-001,VPN Connection Failure  Windows 10/11,IT Support,Network & VPN,612,3.9,89.06,Very High,Meena Pillai,2023-10-07,"vpn,network,remote-access,cisco-anyconnect",1
+IT-002,Microsoft Outlook Email Not Syncing,IT Support,Email & Communication,503,4.4,73.87,High,Meena Pillai,2023-11-14,"outlook,email,sync,exchange,ost",2
+IT-003,New Employee IT Setup Checklist,IT Support,Onboarding,487,4.7,83.84,Very High,Amit Joshi,2024-03-21,"onboarding,it-setup,new-employee,laptop,mfa",3
+IT-017,Phishing Email  How to Identify & Report,IT Support,Security & Access,423,4.2,69.34,High,Amit Joshi,2024-03-10,"phishing,security,email,social-engineering,reporting",4
+HR-001,Annual Leave & PTO Policy,HR Policies,Leave Management,415,4.6,68.02,High,Priya Mehta,2023-07-30,"leave,pto,hr-policy,annual-leave",5
+OPS-001,IT Service Desk  Incident Management SOP,Operations,IT Operations,397,4.0,68.32,High,Sanjay Gupta,2024-02-09,"incident-management,itsm,sla,servicedesk,itil",6
+IT-004,MFA Setup Guide  Microsoft Authenticator,IT Support,Security & Access,397,4.0,63.55,High,Amit Joshi,2023-11-16,"mfa,security,authenticator,microsoft,2fa",7
+TRN-001,Security Awareness Training  Annual Mandatory,Training Materials,Compliance Training,397,4.3,66.93,High,Priya Mehta,2023-08-12,"security,awareness,phishing,mandatory,compliance",8
+IT-007,Microsoft Teams Installation & Configuration,IT Support,Software,356,4.5,52.47,Medium,Meena Pillai,2023-08-11,"teams,microsoft,collaboration,installation",9
+HR-006,Work From Home & Hybrid Work Policy,HR Policies,Remote Work,342,5.0,67.27,High,Divya Nair,2024-04-05,"wfh,remote-work,hybrid,attendance",10
+TRN-002,New Employee Orientation Program,Training Materials,Onboarding,342,4.6,55.72,Medium,Anjali Bose,2023-10-05,"onboarding,orientation,new-employee,culture,hr",11
+IT-016,Video Conferencing Best Practices  Zoom & Teams,IT Support,Software,334,4.7,63.12,High,Meena Pillai,2023-08-19,"video-conferencing,zoom,teams,meeting,audio",12
+HR-002,Code of Conduct & Ethics Policy,HR Policies,Compliance,312,3.9,55.32,Medium,Divya Nair,2024-04-14,"code-of-conduct,ethics,compliance,disciplinary",13
+OPS-002,Employee Onboarding & Offboarding SOP,Operations,HR Operations,312,4.0,55.93,Medium,Divya Nair,2024-02-04,"onboarding,offboarding,hr,exit,sop",14
+TRN-015,Python for Data Analysis  Beginner Course,Training Materials,Technical Skills,312,4.4,58.05,Medium,Priya Mehta,2023-11-18,"python,data-analysis,training,beginners,programming",15
+TRN-008,Excel Advanced Training for Finance Teams,Training Materials,Technical Skills,312,4.9,67.43,High,Priya Mehta,2023-11-01,"excel,finance,advanced,pivot-tables,training",16
+IT-008,SharePoint Access & Permissions Guide,IT Support,Cloud Services,298,4.9,63.85,High,Amit Joshi,2023-09-11,"sharepoint,permissions,access,microsoft-365",17
+IT-005,Password Reset Procedure,IT Support,Security & Access,289,4.9,61.11,High,Meena Pillai,2024-05-25,"password,reset,active-directory,account",18
+TRN-004,Microsoft Teams & 365 Tools Training,Training Materials,Technical Skills,289,4.7,67.67,High,Anjali Bose,2023-12-20,"microsoft-365,teams,sharepoint,outlook,training",19
+HR-003,Recruitment & Hiring Policy,HR Policies,Recruitment,287,4.6,61.0,High,Priya Mehta,2024-03-27,"recruitment,hiring,bgv,talent-acquisition",20

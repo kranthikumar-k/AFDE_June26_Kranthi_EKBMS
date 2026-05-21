@@ -1,0 +1,74 @@
+[
+  {
+    "author_id":"U002",
+    "author_name":"Priya Mehta",
+    "author_dept":"HR",
+    "total_articles":29,
+    "approved":27,
+    "total_views":5799,
+    "avg_rating":4.26,
+    "avg_quality":128.77,
+    "last_activity":"2024-05-29",
+    "approval_rate_pct":93.1
+  },
+  {
+    "author_id":"U006",
+    "author_name":"Divya Nair",
+    "author_dept":"HR",
+    "total_articles":28,
+    "approved":26,
+    "total_views":5358,
+    "avg_rating":4.19,
+    "avg_quality":127.1,
+    "last_activity":"2024-05-02",
+    "approval_rate_pct":92.9
+  },
+  {
+    "author_id":"U009",
+    "author_name":"Sanjay Gupta",
+    "author_dept":"Infrastructure",
+    "total_articles":28,
+    "approved":22,
+    "total_views":4171,
+    "avg_rating":4.15,
+    "avg_quality":124.38,
+    "last_activity":"2024-06-05",
+    "approval_rate_pct":78.6
+  },
+  {
+    "author_id":"U005",
+    "author_name":"Amit Joshi",
+    "author_dept":"IT Support",
+    "total_articles":15,
+    "approved":14,
+    "total_views":3644,
+    "avg_rating":4.33,
+    "avg_quality":129.74,
+    "last_activity":"2024-05-25",
+    "approval_rate_pct":93.3
+  },
+  {
+    "author_id":"U010",
+    "author_name":"Meena Pillai",
+    "author_dept":"IT Support",
+    "total_articles":10,
+    "approved":9,
+    "total_views":3205,
+    "avg_rating":4.47,
+    "avg_quality":132.34,
+    "last_activity":"2024-05-25",
+    "approval_rate_pct":90.0
+  },
+  {
+    "author_id":"U012",
+    "author_name":"Anjali Bose",
+    "author_dept":"Training",
+    "total_articles":10,
+    "approved":10,
+    "total_views":2407,
+    "avg_rating":4.34,
+    "avg_quality":123.46,
+    "last_activity":"2024-03-18",
+    "approval_rate_pct":100.0
+  }
+]

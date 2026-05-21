@@ -1,0 +1,7 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// PHASE 2 — Add these 2 lines into your existing backend/server.js
+// Place them after your existing app.use('/api/...') route lines
+// ─────────────────────────────────────────────────────────────────────────────
+
+app.use('/api/analytics', require('./routes/analytics.routes'));
+app.use('/api/etl',       require('./routes/etl.routes'));

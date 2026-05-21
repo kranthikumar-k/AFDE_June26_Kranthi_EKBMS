@@ -1,0 +1,16 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// PHASE 2 — Add these changes to your frontend/src/App.js
+// ─────────────────────────────────────────────────────────────────────────────
+
+// STEP 1: Add this import at the top of App.js with your other imports:
+import ReportsDashboard from './pages/admin/ReportsDashboard';
+
+// STEP 2: Add this route inside your <Routes> block
+// (place it near your other admin routes like /users, /approvals):
+<Route path="/reports" element={<ReportsDashboard />} />
+
+// ─────────────────────────────────────────────────────────────────────────────
+// STEP 3: Add Reports link to your sidebar/navigation component
+// Find wherever you list nav items and add:
+// { path: '/reports', label: 'Reports', icon: '...' }
+// ─────────────────────────────────────────────────────────────────────────────

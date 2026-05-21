@@ -21,7 +21,8 @@ import SearchPage      from './pages/search/SearchPage';
 import CategoriesPage  from './pages/categories/CategoriesPage';
 import ApprovalPage    from './pages/admin/ApprovalPage';
 import UsersPage       from './pages/admin/UsersPage';
-import ReportsPage     from './pages/admin/ReportsPage';
+import ReportsDashboard from './pages/admin/ReportsDashboard';
+
 import ProfilePage     from './pages/profile/ProfilePage';
 
 // Route guards
@@ -65,7 +66,7 @@ function AppRoutes() {
         <Route path="categories"  element={<CategoriesPage/>}/>
         <Route path="approvals"   element={<RoleRoute roles={['admin','reviewer']}><ApprovalPage/></RoleRoute>}/>
         <Route path="users"       element={<RoleRoute roles={['admin']}><UsersPage/></RoleRoute>}/>
-        <Route path="reports"     element={<RoleRoute roles={['admin']}><ReportsPage/></RoleRoute>}/>
+        <Route path="etl-reports" element={<RoleRoute roles={['admin']}><ReportsDashboard/></RoleRoute>}/>
         <Route path="profile"     element={<ProfilePage/>}/>
       </Route>
 

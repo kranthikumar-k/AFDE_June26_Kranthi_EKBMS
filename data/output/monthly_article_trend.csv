@@ -1,0 +1,61 @@
+created_month,category,articles_created,total_views,avg_views
+2023-06,Finance,2,268,134.0
+2023-06,HR Policies,2,604,302.0
+2023-06,Infrastructure,1,156,156.0
+2023-06,Operations,2,345,172.5
+2023-06,Training Materials,2,490,245.0
+2023-07,Finance,2,296,148.0
+2023-07,HR Policies,1,231,231.0
+2023-07,IT Support,4,1191,297.75
+2023-07,Infrastructure,1,67,67.0
+2023-07,Operations,2,334,167.0
+2023-07,Training Materials,3,853,284.33
+2023-08,Finance,2,235,117.5
+2023-08,HR Policies,1,156,156.0
+2023-08,IT Support,5,1467,293.4
+2023-08,Infrastructure,1,145,145.0
+2023-08,Operations,1,167,167.0
+2023-08,Training Materials,2,345,172.5
+2023-09,Finance,1,167,167.0
+2023-09,HR Policies,1,221,221.0
+2023-09,IT Support,1,503,503.0
+2023-09,Infrastructure,4,480,120.0
+2023-09,Operations,1,289,289.0
+2023-09,Training Materials,2,654,327.0
+2023-10,Finance,1,156,156.0
+2023-10,HR Policies,4,846,211.5
+2023-10,IT Support,1,397,397.0
+2023-10,Infrastructure,1,134,134.0
+2023-10,Operations,2,421,210.5
+2023-10,Training Materials,3,535,178.33
+2023-11,Finance,1,167,167.0
+2023-11,HR Policies,1,98,98.0
+2023-11,IT Support,2,534,267.0
+2023-11,Operations,2,346,173.0
+2023-11,Training Materials,5,1275,255.0
+2023-12,Finance,3,323,107.67
+2023-12,HR Policies,1,189,189.0
+2023-12,IT Support,1,234,234.0
+2023-12,Infrastructure,3,391,130.33
+2023-12,Operations,2,435,217.5
+2024-01,Finance,3,546,182.0
+2024-01,HR Policies,3,455,151.67
+2024-01,IT Support,1,423,423.0
+2024-01,Infrastructure,2,187,93.5
+2024-01,Operations,3,742,247.33
+2024-02,Finance,1,189,189.0
+2024-02,HR Policies,2,410,205.0
+2024-02,IT Support,2,685,342.5
+2024-02,Infrastructure,1,89,89.0
+2024-02,Operations,1,145,145.0
+2024-02,Training Materials,2,490,245.0
+2024-03,Finance,4,677,169.25
+2024-03,HR Policies,3,711,237.0
+2024-03,IT Support,1,289,289.0
+2024-03,Infrastructure,4,546,136.5
+2024-03,Operations,3,568,189.33
+2024-04,HR Policies,1,342,342.0
+2024-04,IT Support,2,334,167.0
+2024-04,Infrastructure,2,243,121.5
+2024-04,Operations,1,134,134.0
+2024-04,Training Materials,1,234,234.0

@@ -1,0 +1,41 @@
+tag,article_count,categories,rank
+finance,16,"Finance,Training Materials",1
+training,14,Training Materials,2
+compliance,12,"Finance,HR Policies,Infrastructure,Training Materials",3
+security,8,"IT Support,Infrastructure,Operations,Training Materials",4
+sop,7,"Finance,Operations",5
+policy,6,"Finance,Operations",6
+network,6,"IT Support,Infrastructure",7
+sla,5,Operations,8
+reporting,5,"Finance,IT Support,Training Materials",9
+onboarding,5,"Finance,HR Policies,IT Support,Operations,Training Materials",10
+mandatory,5,Training Materials,11
+management,4,"Finance,Operations,Training Materials",12
+checklist,4,"Finance,HR Policies,Operations",13
+vendor,4,"Finance,Operations",14
+expense,4,"Finance,HR Policies",15
+new-employee,3,"HR Policies,IT Support,Training Materials",16
+microsoft-365,3,"IT Support,Training Materials",17
+itil,3,Operations,18
+cloud,3,"IT Support,Infrastructure",19
+process,3,Operations,20
+laptop,3,IT Support,21
+soft-skills,3,Training Materials,22
+backup,3,"IT Support,Infrastructure",23
+teams,3,"IT Support,Training Materials",24
+troubleshooting,3,"IT Support,Infrastructure",25
+hardware,3,IT Support,26
+hr,3,"Finance,Operations,Training Materials",27
+outlook,3,"IT Support,Operations,Training Materials",28
+performance,3,"HR Policies,IT Support,Infrastructure",29
+windows,3,IT Support,30
+governance,3,"Infrastructure,Operations",31
+remote-work,2,HR Policies,32
+remote-access,2,IT Support,33
+sharepoint,2,"IT Support,Training Materials",34
+servicedesk,2,"IT Support,Operations",35
+scrum,2,Training Materials,36
+server,2,Infrastructure,37
+storage,2,"IT Support,Infrastructure",38
+statutory,2,"Finance,HR Policies",39
+travel,2,"Finance,HR Policies",40

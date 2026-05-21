@@ -1,0 +1,26 @@
+search_query,search_count,unique_users,top_department,last_searched
+backup procedure,19,5,IT,2024-04-13 16:05:00
+payroll,19,6,Operations,2024-04-12 10:07:00
+onboarding checklist,19,6,IT,2024-04-07 15:34:00
+recruitment process,18,6,Sales,2024-04-08 08:21:00
+expense reimbursement,17,5,IT,2024-04-12 11:55:00
+budget template,17,6,Operations,2024-04-13 09:05:00
+vendor invoice,16,6,Engineering,2024-04-08 16:02:00
+gst filing,14,6,Finance,2024-03-24 10:38:00
+performance review,14,6,Engineering,2024-04-11 10:04:00
+disaster recovery,13,6,Engineering,2024-04-08 10:55:00
+outlook not syncing,13,5,Sales,2024-04-12 15:18:00
+password reset,13,5,Engineering,2024-04-12 17:43:00
+appraisal,13,6,IT,2024-04-06 17:55:00
+leave policy,13,6,HR,2024-03-22 18:44:00
+wfh policy,12,6,Engineering,2024-04-04 10:42:00
+incident management,12,5,Engineering,2024-04-07 08:37:00
+server down,12,5,Marketing,2024-04-09 17:15:00
+vpn not working,12,5,Sales,2024-03-17 17:40:00
+code of conduct,11,5,Sales,2024-04-13 10:21:00
+security training,11,6,Marketing,2024-04-10 17:37:00
+mfa setup,11,6,HR,2024-04-02 12:01:00
+teams installation,11,6,Operations,2024-04-09 08:30:00
+phishing email,11,6,Finance,2024-04-13 12:03:00
+access denied,10,5,IT,2024-03-27 12:16:00
+laptop slow,10,4,Operations,2024-04-06 11:26:00

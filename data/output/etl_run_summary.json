@@ -1,0 +1,23 @@
+{
+  "etl_run_id": "ETL-20260521165126",
+  "completed_at": "2026-05-21T16:51:26.284893",
+  "source_records": {
+    "articles": 120,
+    "events": 500
+  },
+  "outputs": {
+    "processed_tables": 5,
+    "analytics_tables": 8,
+    "total_tables": 13
+  },
+  "analytics_highlights": {
+    "total_articles": 120,
+    "approved_articles": 108,
+    "total_views": 24584,
+    "most_viewed_article": "VPN Connection Failure  Windows 10/11",
+    "top_category_by_views": "IT Support",
+    "total_search_events": 144,
+    "unique_search_terms": 25,
+    "top_search_term": "backup procedure"
+  }
+}

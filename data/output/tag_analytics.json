@@ -1,0 +1,242 @@
+[
+  {
+    "tag":"finance",
+    "article_count":16,
+    "categories":"Finance,Training Materials",
+    "rank":1
+  },
+  {
+    "tag":"training",
+    "article_count":14,
+    "categories":"Training Materials",
+    "rank":2
+  },
+  {
+    "tag":"compliance",
+    "article_count":12,
+    "categories":"Finance,HR Policies,Infrastructure,Training Materials",
+    "rank":3
+  },
+  {
+    "tag":"security",
+    "article_count":8,
+    "categories":"IT Support,Infrastructure,Operations,Training Materials",
+    "rank":4
+  },
+  {
+    "tag":"sop",
+    "article_count":7,
+    "categories":"Finance,Operations",
+    "rank":5
+  },
+  {
+    "tag":"policy",
+    "article_count":6,
+    "categories":"Finance,Operations",
+    "rank":6
+  },
+  {
+    "tag":"network",
+    "article_count":6,
+    "categories":"IT Support,Infrastructure",
+    "rank":7
+  },
+  {
+    "tag":"sla",
+    "article_count":5,
+    "categories":"Operations",
+    "rank":8
+  },
+  {
+    "tag":"reporting",
+    "article_count":5,
+    "categories":"Finance,IT Support,Training Materials",
+    "rank":9
+  },
+  {
+    "tag":"onboarding",
+    "article_count":5,
+    "categories":"Finance,HR Policies,IT Support,Operations,Training Materials",
+    "rank":10
+  },
+  {
+    "tag":"mandatory",
+    "article_count":5,
+    "categories":"Training Materials",
+    "rank":11
+  },
+  {
+    "tag":"management",
+    "article_count":4,
+    "categories":"Finance,Operations,Training Materials",
+    "rank":12
+  },
+  {
+    "tag":"checklist",
+    "article_count":4,
+    "categories":"Finance,HR Policies,Operations",
+    "rank":13
+  },
+  {
+    "tag":"vendor",
+    "article_count":4,
+    "categories":"Finance,Operations",
+    "rank":14
+  },
+  {
+    "tag":"expense",
+    "article_count":4,
+    "categories":"Finance,HR Policies",
+    "rank":15
+  },
+  {
+    "tag":"new-employee",
+    "article_count":3,
+    "categories":"HR Policies,IT Support,Training Materials",
+    "rank":16
+  },
+  {
+    "tag":"microsoft-365",
+    "article_count":3,
+    "categories":"IT Support,Training Materials",
+    "rank":17
+  },
+  {
+    "tag":"itil",
+    "article_count":3,
+    "categories":"Operations",
+    "rank":18
+  },
+  {
+    "tag":"cloud",
+    "article_count":3,
+    "categories":"IT Support,Infrastructure",
+    "rank":19
+  },
+  {
+    "tag":"process",
+    "article_count":3,
+    "categories":"Operations",
+    "rank":20
+  },
+  {
+    "tag":"laptop",
+    "article_count":3,
+    "categories":"IT Support",
+    "rank":21
+  },
+  {
+    "tag":"soft-skills",
+    "article_count":3,
+    "categories":"Training Materials",
+    "rank":22
+  },
+  {
+    "tag":"backup",
+    "article_count":3,
+    "categories":"IT Support,Infrastructure",
+    "rank":23
+  },
+  {
+    "tag":"teams",
+    "article_count":3,
+    "categories":"IT Support,Training Materials",
+    "rank":24
+  },
+  {
+    "tag":"troubleshooting",
+    "article_count":3,
+    "categories":"IT Support,Infrastructure",
+    "rank":25
+  },
+  {
+    "tag":"hardware",
+    "article_count":3,
+    "categories":"IT Support",
+    "rank":26
+  },
+  {
+    "tag":"hr",
+    "article_count":3,
+    "categories":"Finance,Operations,Training Materials",
+    "rank":27
+  },
+  {
+    "tag":"outlook",
+    "article_count":3,
+    "categories":"IT Support,Operations,Training Materials",
+    "rank":28
+  },
+  {
+    "tag":"performance",
+    "article_count":3,
+    "categories":"HR Policies,IT Support,Infrastructure",
+    "rank":29
+  },
+  {
+    "tag":"windows",
+    "article_count":3,
+    "categories":"IT Support",
+    "rank":30
+  },
+  {
+    "tag":"governance",
+    "article_count":3,
+    "categories":"Infrastructure,Operations",
+    "rank":31
+  },
+  {
+    "tag":"remote-work",
+    "article_count":2,
+    "categories":"HR Policies",
+    "rank":32
+  },
+  {
+    "tag":"remote-access",
+    "article_count":2,
+    "categories":"IT Support",
+    "rank":33
+  },
+  {
+    "tag":"sharepoint",
+    "article_count":2,
+    "categories":"IT Support,Training Materials",
+    "rank":34
+  },
+  {
+    "tag":"servicedesk",
+    "article_count":2,
+    "categories":"IT Support,Operations",
+    "rank":35
+  },
+  {
+    "tag":"scrum",
+    "article_count":2,
+    "categories":"Training Materials",
+    "rank":36
+  },
+  {
+    "tag":"server",
+    "article_count":2,
+    "categories":"Infrastructure",
+    "rank":37
+  },
+  {
+    "tag":"storage",
+    "article_count":2,
+    "categories":"IT Support,Infrastructure",
+    "rank":38
+  },
+  {
+    "tag":"statutory",
+    "article_count":2,
+    "categories":"Finance,HR Policies",
+    "rank":39
+  },
+  {
+    "tag":"travel",
+    "article_count":2,
+    "categories":"Finance,HR Policies",
+    "rank":40
+  }
+]

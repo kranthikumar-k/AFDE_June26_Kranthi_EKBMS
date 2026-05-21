@@ -1,0 +1,501 @@
+event_id,event_type,search_query,article_id,user_role,category,event_date,session_duration_sec,device_type,department,event_month,event_week,event_hour,event_dayofweek,is_weekend
+EVT-0001,download,,IT-011,Reviewer,IT Support,2024-03-29 10:32:00,427,Mobile,Marketing,2024-03,2024-03-25/2024-03-31,10,Friday,False
+EVT-0002,bookmark,expense reimbursement,TRN-014,Admin,Training Materials,2024-03-22 16:44:00,207,Tablet,IT,2024-03,2024-03-18/2024-03-24,16,Friday,False
+EVT-0003,view,,IT-017,Admin,IT Support,2024-03-20 08:55:00,397,Desktop,Operations,2024-03,2024-03-18/2024-03-24,8,Wednesday,False
+EVT-0004,bookmark,expense reimbursement,IT-005,HR Team,IT Support,2024-03-24 15:26:00,533,Mobile,Sales,2024-03,2024-03-18/2024-03-24,15,Sunday,True
+EVT-0005,view,,TRN-003,Employee,Training Materials,2024-04-11 11:18:00,63,Desktop,IT,2024-04,2024-04-08/2024-04-14,11,Thursday,False
+EVT-0006,view,security training,IT-017,HR Team,IT Support,2024-04-05 15:35:00,553,Desktop,Marketing,2024-04,2024-04-01/2024-04-07,15,Friday,False
+EVT-0007,download,onboarding checklist,IT-015,Employee,IT Support,2024-04-07 15:34:00,253,Mobile,HR,2024-04,2024-04-01/2024-04-07,15,Sunday,True
+EVT-0008,view,,OPS-007,Employee,Operations,2024-02-27 12:22:00,119,Mobile,Engineering,2024-02,2024-02-26/2024-03-03,12,Tuesday,False
+EVT-0009,view,,FIN-020,Technical Support,Finance,2024-03-16 13:55:00,468,Desktop,Marketing,2024-03,2024-03-11/2024-03-17,13,Saturday,True
+EVT-0010,view,expense reimbursement,OPS-001,Employee,Operations,2024-03-13 13:34:00,317,Tablet,Marketing,2024-03,2024-03-11/2024-03-17,13,Wednesday,False
+EVT-0011,download,,INF-002,Reviewer,Infrastructure,2024-03-06 18:52:00,127,Desktop,Engineering,2024-03,2024-03-04/2024-03-10,18,Wednesday,False
+EVT-0012,search,vendor invoice,OPS-018,Technical Support,Operations,2024-01-17 10:15:00,179,Desktop,Engineering,2024-01,2024-01-15/2024-01-21,10,Wednesday,False
+EVT-0013,bookmark,appraisal,FIN-018,HR Team,Finance,2024-03-21 12:40:00,454,Mobile,Operations,2024-03,2024-03-18/2024-03-24,12,Thursday,False
+EVT-0014,search,password reset,FIN-002,Technical Support,Finance,2024-02-05 13:29:00,529,Desktop,Marketing,2024-02,2024-02-05/2024-02-11,13,Monday,False
+EVT-0015,search,leave policy,OPS-012,Admin,Operations,2024-03-22 18:44:00,396,Desktop,Engineering,2024-03,2024-03-18/2024-03-24,18,Friday,False
+EVT-0016,view,security training,INF-011,Author,Infrastructure,2024-03-04 12:20:00,320,Desktop,Marketing,2024-03,2024-03-04/2024-03-10,12,Monday,False
+EVT-0017,bookmark,teams installation,HR-017,Technical Support,HR Policies,2024-04-07 08:02:00,131,Mobile,HR,2024-04,2024-04-01/2024-04-07,8,Sunday,True
+EVT-0018,view,onboarding checklist,OPS-019,Employee,Operations,2024-02-24 11:44:00,165,Desktop,IT,2024-02,2024-02-19/2024-02-25,11,Saturday,True
+EVT-0019,download,,HR-012,Reviewer,HR Policies,2024-03-26 18:10:00,83,Mobile,Sales,2024-03,2024-03-25/2024-03-31,18,Tuesday,False
+EVT-0020,view,backup procedure,FIN-013,Employee,Finance,2024-03-31 09:00:00,248,Mobile,HR,2024-03,2024-03-25/2024-03-31,9,Sunday,True
+EVT-0021,view,expense reimbursement,TRN-016,Admin,Training Materials,2024-01-02 08:44:00,381,Desktop,Engineering,2024-01,2024-01-01/2024-01-07,8,Tuesday,False
+EVT-0022,view,vendor invoice,FIN-009,Author,Finance,2024-02-19 09:46:00,134,Desktop,Finance,2024-02,2024-02-19/2024-02-25,9,Monday,False
+EVT-0023,download,,OPS-013,Author,Operations,2024-03-23 18:09:00,100,Tablet,Marketing,2024-03,2024-03-18/2024-03-24,18,Saturday,True
+EVT-0024,view,leave policy,TRN-019,Technical Support,Training Materials,2024-01-28 18:47:00,185,Mobile,Marketing,2024-01,2024-01-22/2024-01-28,18,Sunday,True
+EVT-0025,view,,INF-017,Employee,Infrastructure,2024-01-18 09:37:00,423,Desktop,Operations,2024-01,2024-01-15/2024-01-21,9,Thursday,False
+EVT-0026,view,,OPS-002,Technical Support,Operations,2024-01-11 11:35:00,321,Desktop,Engineering,2024-01,2024-01-08/2024-01-14,11,Thursday,False
+EVT-0027,download,,OPS-013,HR Team,Operations,2024-03-06 11:47:00,431,Desktop,Sales,2024-03,2024-03-04/2024-03-10,11,Wednesday,False
+EVT-0028,view,vpn not working,OPS-001,Employee,Operations,2024-01-31 15:40:00,102,Tablet,HR,2024-01,2024-01-29/2024-02-04,15,Wednesday,False
+EVT-0029,download,,OPS-020,HR Team,Operations,2024-02-23 13:34:00,206,Mobile,Engineering,2024-02,2024-02-19/2024-02-25,13,Friday,False
+EVT-0030,search,,HR-003,Author,HR Policies,2024-01-06 08:50:00,437,Tablet,Finance,2024-01,2024-01-01/2024-01-07,8,Saturday,True
+EVT-0031,bookmark,budget template,FIN-012,Admin,Finance,2024-01-11 18:34:00,580,Tablet,IT,2024-01,2024-01-08/2024-01-14,18,Thursday,False
+EVT-0032,download,,HR-011,Author,HR Policies,2024-04-13 10:34:00,364,Mobile,Marketing,2024-04,2024-04-08/2024-04-14,10,Saturday,True
+EVT-0033,search,budget template,FIN-018,Admin,Finance,2024-04-03 11:03:00,280,Desktop,Operations,2024-04,2024-04-01/2024-04-07,11,Wednesday,False
+EVT-0034,search,onboarding checklist,INF-019,Technical Support,Infrastructure,2024-03-25 10:07:00,42,Desktop,Sales,2024-03,2024-03-25/2024-03-31,10,Monday,False
+EVT-0035,bookmark,leave policy,IT-001,HR Team,IT Support,2024-03-07 12:10:00,410,Desktop,Sales,2024-03,2024-03-04/2024-03-10,12,Thursday,False
+EVT-0036,download,recruitment process,OPS-012,Employee,Operations,2024-04-08 08:21:00,469,Desktop,Marketing,2024-04,2024-04-08/2024-04-14,8,Monday,False
+EVT-0037,search,password reset,IT-014,HR Team,IT Support,2024-02-16 08:31:00,200,Desktop,IT,2024-02,2024-02-12/2024-02-18,8,Friday,False
+EVT-0038,search,wfh policy,FIN-019,Technical Support,Finance,2024-04-02 09:14:00,551,Desktop,HR,2024-04,2024-04-01/2024-04-07,9,Tuesday,False
+EVT-0039,search,leave policy,IT-012,Admin,IT Support,2024-01-20 10:59:00,66,Tablet,Engineering,2024-01,2024-01-15/2024-01-21,10,Saturday,True
+EVT-0040,bookmark,,FIN-015,Author,Finance,2024-02-23 13:17:00,109,Tablet,Finance,2024-02,2024-02-19/2024-02-25,13,Friday,False
+EVT-0041,search,,TRN-005,HR Team,Training Materials,2024-01-06 14:04:00,506,Desktop,Engineering,2024-01,2024-01-01/2024-01-07,14,Saturday,True
+EVT-0042,search,backup procedure,INF-002,Employee,Infrastructure,2024-02-17 11:18:00,341,Tablet,IT,2024-02,2024-02-12/2024-02-18,11,Saturday,True
+EVT-0043,bookmark,disaster recovery,INF-008,Author,Infrastructure,2024-04-03 16:48:00,281,Desktop,HR,2024-04,2024-04-01/2024-04-07,16,Wednesday,False
+EVT-0044,view,vendor invoice,HR-004,Technical Support,HR Policies,2024-03-29 08:21:00,31,Mobile,Engineering,2024-03,2024-03-25/2024-03-31,8,Friday,False
+EVT-0045,download,,FIN-014,HR Team,Finance,2024-01-31 14:31:00,91,Desktop,Sales,2024-01,2024-01-29/2024-02-04,14,Wednesday,False
+EVT-0046,search,wfh policy,HR-012,HR Team,HR Policies,2024-02-22 13:29:00,116,Tablet,HR,2024-02,2024-02-19/2024-02-25,13,Thursday,False
+EVT-0047,bookmark,,HR-018,HR Team,HR Policies,2024-01-08 14:42:00,163,Desktop,Finance,2024-01,2024-01-08/2024-01-14,14,Monday,False
+EVT-0048,download,wfh policy,OPS-009,Admin,Operations,2024-03-30 13:20:00,493,Desktop,IT,2024-03,2024-03-25/2024-03-31,13,Saturday,True
+EVT-0049,view,password reset,IT-006,HR Team,IT Support,2024-01-14 10:06:00,198,Mobile,Operations,2024-01,2024-01-08/2024-01-14,10,Sunday,True
+EVT-0050,search,mfa setup,INF-013,Author,Infrastructure,2024-02-27 12:29:00,301,Desktop,HR,2024-02,2024-02-26/2024-03-03,12,Tuesday,False
+EVT-0051,download,phishing email,OPS-004,Technical Support,Operations,2024-03-18 08:13:00,365,Desktop,HR,2024-03,2024-03-18/2024-03-24,8,Monday,False
+EVT-0052,download,access denied,IT-012,Employee,IT Support,2024-03-27 12:16:00,208,Desktop,Operations,2024-03,2024-03-25/2024-03-31,12,Wednesday,False
+EVT-0053,view,,TRN-012,Employee,Training Materials,2024-04-12 10:07:00,42,Desktop,Engineering,2024-04,2024-04-08/2024-04-14,10,Friday,False
+EVT-0054,view,,IT-009,Admin,IT Support,2024-02-17 18:40:00,116,Tablet,Marketing,2024-02,2024-02-12/2024-02-18,18,Saturday,True
+EVT-0055,search,,OPS-018,Employee,Operations,2024-01-26 18:28:00,161,Desktop,Engineering,2024-01,2024-01-22/2024-01-28,18,Friday,False
+EVT-0056,search,mfa setup,HR-016,Employee,HR Policies,2024-01-22 17:27:00,434,Mobile,HR,2024-01,2024-01-22/2024-01-28,17,Monday,False
+EVT-0057,bookmark,,FIN-008,Author,Finance,2024-01-24 12:17:00,486,Desktop,HR,2024-01,2024-01-22/2024-01-28,12,Wednesday,False
+EVT-0058,view,gst filing,TRN-020,Admin,Training Materials,2024-02-22 16:30:00,92,Desktop,Finance,2024-02,2024-02-19/2024-02-25,16,Thursday,False
+EVT-0059,bookmark,,HR-018,HR Team,HR Policies,2024-02-01 18:51:00,586,Desktop,Operations,2024-02,2024-01-29/2024-02-04,18,Thursday,False
+EVT-0060,bookmark,access denied,INF-006,Admin,Infrastructure,2024-02-14 17:32:00,359,Mobile,Finance,2024-02,2024-02-12/2024-02-18,17,Wednesday,False
+EVT-0061,download,phishing email,HR-004,Employee,HR Policies,2024-04-13 12:03:00,513,Tablet,Finance,2024-04,2024-04-08/2024-04-14,12,Saturday,True
+EVT-0062,view,recruitment process,TRN-015,Employee,Training Materials,2024-02-01 18:15:00,302,Tablet,Engineering,2024-02,2024-01-29/2024-02-04,18,Thursday,False
+EVT-0063,view,server down,HR-008,Admin,HR Policies,2024-02-15 10:11:00,272,Tablet,Finance,2024-02,2024-02-12/2024-02-18,10,Thursday,False
+EVT-0064,download,server down,FIN-010,Employee,Finance,2024-03-31 13:36:00,175,Tablet,IT,2024-03,2024-03-25/2024-03-31,13,Sunday,True
+EVT-0065,download,,TRN-010,Employee,Training Materials,2024-01-12 08:14:00,254,Desktop,Marketing,2024-01,2024-01-08/2024-01-14,8,Friday,False
+EVT-0066,download,code of conduct,HR-001,Author,HR Policies,2024-04-13 10:21:00,211,Desktop,HR,2024-04,2024-04-08/2024-04-14,10,Saturday,True
+EVT-0067,view,leave policy,HR-019,HR Team,HR Policies,2024-02-16 09:23:00,435,Tablet,HR,2024-02,2024-02-12/2024-02-18,9,Friday,False
+EVT-0068,download,,IT-019,Author,IT Support,2024-04-03 14:50:00,528,Desktop,IT,2024-04,2024-04-01/2024-04-07,14,Wednesday,False
+EVT-0069,download,,TRN-012,HR Team,Training Materials,2024-04-14 10:24:00,344,Desktop,IT,2024-04,2024-04-08/2024-04-14,10,Sunday,True
+EVT-0070,search,phishing email,FIN-014,HR Team,Finance,2024-02-20 17:02:00,216,Tablet,Finance,2024-02,2024-02-19/2024-02-25,17,Tuesday,False
+EVT-0071,search,gst filing,IT-009,Author,IT Support,2024-02-12 09:15:00,385,Desktop,IT,2024-02,2024-02-12/2024-02-18,9,Monday,False
+EVT-0072,search,budget template,OPS-014,Technical Support,Operations,2024-03-22 13:28:00,41,Desktop,IT,2024-03,2024-03-18/2024-03-24,13,Friday,False
+EVT-0073,search,appraisal,FIN-009,Employee,Finance,2024-04-02 08:03:00,425,Mobile,Sales,2024-04,2024-04-01/2024-04-07,8,Tuesday,False
+EVT-0074,bookmark,vendor invoice,IT-002,Admin,IT Support,2024-02-14 16:24:00,133,Mobile,Engineering,2024-02,2024-02-12/2024-02-18,16,Wednesday,False
+EVT-0075,view,,FIN-004,Employee,Finance,2024-04-12 08:18:00,50,Desktop,Finance,2024-04,2024-04-08/2024-04-14,8,Friday,False
+EVT-0076,download,,HR-010,Admin,HR Policies,2024-01-21 09:35:00,125,Desktop,Marketing,2024-01,2024-01-15/2024-01-21,9,Sunday,True
+EVT-0077,bookmark,gst filing,OPS-015,Admin,Operations,2024-03-24 10:38:00,474,Desktop,HR,2024-03,2024-03-18/2024-03-24,10,Sunday,True
+EVT-0078,view,onboarding checklist,INF-003,Admin,Infrastructure,2024-03-30 16:46:00,583,Desktop,Sales,2024-03,2024-03-25/2024-03-31,16,Saturday,True
+EVT-0079,view,,IT-019,Admin,IT Support,2024-03-14 16:53:00,532,Desktop,HR,2024-03,2024-03-11/2024-03-17,16,Thursday,False
+EVT-0080,bookmark,,HR-001,Technical Support,HR Policies,2024-03-21 17:30:00,234,Desktop,HR,2024-03,2024-03-18/2024-03-24,17,Thursday,False
+EVT-0081,download,outlook not syncing,IT-002,Admin,IT Support,2024-01-15 12:50:00,437,Mobile,Operations,2024-01,2024-01-15/2024-01-21,12,Monday,False
+EVT-0082,search,incident management,IT-014,Admin,IT Support,2024-01-24 13:56:00,420,Desktop,IT,2024-01,2024-01-22/2024-01-28,13,Wednesday,False
+EVT-0083,download,disaster recovery,HR-006,Reviewer,HR Policies,2024-01-29 12:36:00,93,Desktop,Engineering,2024-01,2024-01-29/2024-02-04,12,Monday,False
+EVT-0084,search,,FIN-006,Reviewer,Finance,2024-04-13 16:26:00,262,Tablet,HR,2024-04,2024-04-08/2024-04-14,16,Saturday,True
+EVT-0085,bookmark,payroll,OPS-005,Technical Support,Operations,2024-03-01 17:56:00,271,Mobile,Finance,2024-03,2024-02-26/2024-03-03,17,Friday,False
+EVT-0086,search,password reset,INF-011,HR Team,Infrastructure,2024-04-12 17:43:00,180,Desktop,Engineering,2024-04,2024-04-08/2024-04-14,17,Friday,False
+EVT-0087,view,disaster recovery,IT-003,Author,IT Support,2024-01-17 08:27:00,110,Mobile,IT,2024-01,2024-01-15/2024-01-21,8,Wednesday,False
+EVT-0088,download,budget template,HR-019,Technical Support,HR Policies,2024-04-13 09:05:00,427,Tablet,Operations,2024-04,2024-04-08/2024-04-14,9,Saturday,True
+EVT-0089,download,security training,INF-002,Employee,Infrastructure,2024-04-10 17:37:00,565,Mobile,HR,2024-04,2024-04-08/2024-04-14,17,Wednesday,False
+EVT-0090,view,vendor invoice,HR-020,HR Team,HR Policies,2024-04-07 09:59:00,138,Tablet,Engineering,2024-04,2024-04-01/2024-04-07,9,Sunday,True
+EVT-0091,download,onboarding checklist,OPS-001,Reviewer,Operations,2024-02-22 12:24:00,527,Tablet,Marketing,2024-02,2024-02-19/2024-02-25,12,Thursday,False
+EVT-0092,view,,HR-005,Author,HR Policies,2024-03-20 17:43:00,441,Desktop,Operations,2024-03,2024-03-18/2024-03-24,17,Wednesday,False
+EVT-0093,view,,FIN-009,Admin,Finance,2024-02-04 13:01:00,375,Desktop,Finance,2024-02,2024-01-29/2024-02-04,13,Sunday,True
+EVT-0094,bookmark,wfh policy,OPS-008,Technical Support,Operations,2024-01-13 11:08:00,337,Mobile,Engineering,2024-01,2024-01-08/2024-01-14,11,Saturday,True
+EVT-0095,bookmark,mfa setup,IT-015,Employee,IT Support,2024-01-25 15:13:00,446,Mobile,Engineering,2024-01,2024-01-22/2024-01-28,15,Thursday,False
+EVT-0096,download,performance review,OPS-012,HR Team,Operations,2024-04-11 10:04:00,348,Tablet,Operations,2024-04,2024-04-08/2024-04-14,10,Thursday,False
+EVT-0097,search,,FIN-020,Author,Finance,2024-01-08 11:02:00,497,Desktop,Finance,2024-01,2024-01-08/2024-01-14,11,Monday,False
+EVT-0098,download,access denied,IT-006,Admin,IT Support,2024-03-05 14:40:00,156,Desktop,IT,2024-03,2024-03-04/2024-03-10,14,Tuesday,False
+EVT-0099,bookmark,,TRN-003,Admin,Training Materials,2024-03-16 16:22:00,382,Desktop,Engineering,2024-03,2024-03-11/2024-03-17,16,Saturday,True
+EVT-0100,search,,FIN-016,Admin,Finance,2024-01-07 10:54:00,249,Desktop,Sales,2024-01,2024-01-01/2024-01-07,10,Sunday,True
+EVT-0101,view,,FIN-007,Admin,Finance,2024-03-06 08:55:00,39,Mobile,IT,2024-03,2024-03-04/2024-03-10,8,Wednesday,False
+EVT-0102,search,,IT-003,HR Team,IT Support,2024-04-13 12:45:00,311,Mobile,Operations,2024-04,2024-04-08/2024-04-14,12,Saturday,True
+EVT-0103,download,,INF-019,Reviewer,Infrastructure,2024-03-27 16:52:00,436,Tablet,HR,2024-03,2024-03-25/2024-03-31,16,Wednesday,False
+EVT-0104,download,leave policy,TRN-006,HR Team,Training Materials,2024-03-18 12:19:00,140,Mobile,HR,2024-03,2024-03-18/2024-03-24,12,Monday,False
+EVT-0105,download,mfa setup,IT-016,Reviewer,IT Support,2024-03-24 18:19:00,222,Desktop,Marketing,2024-03,2024-03-18/2024-03-24,18,Sunday,True
+EVT-0106,search,recruitment process,IT-011,HR Team,IT Support,2024-02-21 18:20:00,173,Desktop,Sales,2024-02,2024-02-19/2024-02-25,18,Wednesday,False
+EVT-0107,download,code of conduct,IT-018,Admin,IT Support,2024-02-19 08:37:00,224,Desktop,Sales,2024-02,2024-02-19/2024-02-25,8,Monday,False
+EVT-0108,bookmark,access denied,IT-009,Technical Support,IT Support,2024-02-15 16:19:00,204,Tablet,IT,2024-02,2024-02-12/2024-02-18,16,Thursday,False
+EVT-0109,bookmark,,HR-013,Reviewer,HR Policies,2024-04-02 16:48:00,217,Desktop,Sales,2024-04,2024-04-01/2024-04-07,16,Tuesday,False
+EVT-0110,download,,IT-009,Reviewer,IT Support,2024-02-23 13:23:00,296,Tablet,Finance,2024-02,2024-02-19/2024-02-25,13,Friday,False
+EVT-0111,search,disaster recovery,OPS-009,Technical Support,Operations,2024-03-15 17:39:00,102,Mobile,IT,2024-03,2024-03-11/2024-03-17,17,Friday,False
+EVT-0112,bookmark,performance review,HR-016,Admin,HR Policies,2024-01-07 10:08:00,235,Desktop,Operations,2024-01,2024-01-01/2024-01-07,10,Sunday,True
+EVT-0113,bookmark,,OPS-015,Technical Support,Operations,2024-01-24 09:31:00,370,Desktop,Finance,2024-01,2024-01-22/2024-01-28,9,Wednesday,False
+EVT-0114,search,budget template,HR-008,Author,HR Policies,2024-04-07 10:36:00,192,Mobile,Engineering,2024-04,2024-04-01/2024-04-07,10,Sunday,True
+EVT-0115,search,,FIN-020,Admin,Finance,2024-03-22 14:25:00,469,Mobile,Operations,2024-03,2024-03-18/2024-03-24,14,Friday,False
+EVT-0116,view,leave policy,HR-005,Employee,HR Policies,2024-02-11 16:12:00,48,Desktop,Sales,2024-02,2024-02-05/2024-02-11,16,Sunday,True
+EVT-0117,view,server down,IT-012,Reviewer,IT Support,2024-02-09 10:06:00,422,Tablet,Marketing,2024-02,2024-02-05/2024-02-11,10,Friday,False
+EVT-0118,search,backup procedure,IT-002,Reviewer,IT Support,2024-02-07 15:46:00,562,Tablet,Marketing,2024-02,2024-02-05/2024-02-11,15,Wednesday,False
+EVT-0119,view,mfa setup,INF-016,Admin,Infrastructure,2024-02-15 11:10:00,443,Desktop,IT,2024-02,2024-02-12/2024-02-18,11,Thursday,False
+EVT-0120,view,,FIN-014,Employee,Finance,2024-03-16 16:10:00,156,Desktop,Sales,2024-03,2024-03-11/2024-03-17,16,Saturday,True
+EVT-0121,search,budget template,OPS-002,Technical Support,Operations,2024-02-02 16:39:00,79,Tablet,HR,2024-02,2024-01-29/2024-02-04,16,Friday,False
+EVT-0122,search,,HR-014,Employee,HR Policies,2024-02-23 15:24:00,156,Tablet,Finance,2024-02,2024-02-19/2024-02-25,15,Friday,False
+EVT-0123,view,,FIN-010,Technical Support,Finance,2024-03-21 08:19:00,460,Desktop,Sales,2024-03,2024-03-18/2024-03-24,8,Thursday,False
+EVT-0124,view,performance review,IT-015,Employee,IT Support,2024-03-06 17:07:00,319,Desktop,Engineering,2024-03,2024-03-04/2024-03-10,17,Wednesday,False
+EVT-0125,view,onboarding checklist,TRN-004,Reviewer,Training Materials,2024-03-07 11:22:00,449,Desktop,IT,2024-03,2024-03-04/2024-03-10,11,Thursday,False
+EVT-0126,bookmark,vpn not working,TRN-011,Technical Support,Training Materials,2024-03-02 13:15:00,32,Desktop,Sales,2024-03,2024-02-26/2024-03-03,13,Saturday,True
+EVT-0127,search,password reset,OPS-017,Technical Support,Operations,2024-03-04 10:05:00,553,Desktop,Sales,2024-03,2024-03-04/2024-03-10,10,Monday,False
+EVT-0128,download,server down,HR-013,Admin,HR Policies,2024-02-07 12:29:00,81,Desktop,Engineering,2024-02,2024-02-05/2024-02-11,12,Wednesday,False
+EVT-0129,search,phishing email,OPS-012,Reviewer,Operations,2024-04-12 18:20:00,466,Desktop,HR,2024-04,2024-04-08/2024-04-14,18,Friday,False
+EVT-0130,search,,OPS-014,Author,Operations,2024-03-25 18:10:00,366,Desktop,Operations,2024-03,2024-03-25/2024-03-31,18,Monday,False
+EVT-0131,search,gst filing,IT-015,Reviewer,IT Support,2024-01-24 09:25:00,439,Mobile,Finance,2024-01,2024-01-22/2024-01-28,9,Wednesday,False
+EVT-0132,bookmark,payroll,FIN-009,Technical Support,Finance,2024-04-12 10:07:00,165,Desktop,Engineering,2024-04,2024-04-08/2024-04-14,10,Friday,False
+EVT-0133,bookmark,phishing email,HR-014,Admin,HR Policies,2024-04-12 17:43:00,478,Desktop,Marketing,2024-04,2024-04-08/2024-04-14,17,Friday,False
+EVT-0134,download,payroll,FIN-020,Technical Support,Finance,2024-04-03 10:30:00,529,Desktop,Operations,2024-04,2024-04-01/2024-04-07,10,Wednesday,False
+EVT-0135,search,,HR-006,Reviewer,HR Policies,2024-01-02 18:33:00,259,Desktop,Marketing,2024-01,2024-01-01/2024-01-07,18,Tuesday,False
+EVT-0136,search,performance review,FIN-009,Technical Support,Finance,2024-02-01 15:22:00,424,Desktop,Engineering,2024-02,2024-01-29/2024-02-04,15,Thursday,False
+EVT-0137,search,,OPS-015,Author,Operations,2024-03-05 15:54:00,537,Desktop,HR,2024-03,2024-03-04/2024-03-10,15,Tuesday,False
+EVT-0138,download,,TRN-003,Reviewer,Training Materials,2024-01-07 16:14:00,593,Mobile,Operations,2024-01,2024-01-01/2024-01-07,16,Sunday,True
+EVT-0139,bookmark,appraisal,HR-011,HR Team,HR Policies,2024-02-27 09:54:00,540,Mobile,Finance,2024-02,2024-02-26/2024-03-03,9,Tuesday,False
+EVT-0140,search,,TRN-004,Admin,Training Materials,2024-01-05 16:35:00,30,Desktop,Engineering,2024-01,2024-01-01/2024-01-07,16,Friday,False
+EVT-0141,download,gst filing,TRN-020,HR Team,Training Materials,2024-01-27 18:42:00,497,Desktop,Finance,2024-01,2024-01-22/2024-01-28,18,Saturday,True
+EVT-0142,view,vpn not working,OPS-005,Reviewer,Operations,2024-03-12 17:38:00,514,Desktop,Sales,2024-03,2024-03-11/2024-03-17,17,Tuesday,False
+EVT-0143,search,disaster recovery,HR-015,Author,HR Policies,2024-01-01 13:22:00,328,Tablet,Marketing,2024-01,2024-01-01/2024-01-07,13,Monday,False
+EVT-0144,search,,FIN-010,Author,Finance,2024-03-04 10:52:00,449,Desktop,Finance,2024-03,2024-03-04/2024-03-10,10,Monday,False
+EVT-0145,view,,IT-006,Admin,IT Support,2024-01-28 15:52:00,225,Desktop,HR,2024-01,2024-01-22/2024-01-28,15,Sunday,True
+EVT-0146,search,recruitment process,INF-014,Technical Support,Infrastructure,2024-03-16 09:49:00,491,Mobile,Sales,2024-03,2024-03-11/2024-03-17,9,Saturday,True
+EVT-0147,view,teams installation,TRN-005,Employee,Training Materials,2024-03-08 08:35:00,473,Tablet,Operations,2024-03,2024-03-04/2024-03-10,8,Friday,False
+EVT-0148,view,performance review,FIN-020,Author,Finance,2024-04-03 10:06:00,426,Tablet,Marketing,2024-04,2024-04-01/2024-04-07,10,Wednesday,False
+EVT-0149,bookmark,mfa setup,TRN-005,HR Team,Training Materials,2024-03-29 11:17:00,437,Desktop,Finance,2024-03,2024-03-25/2024-03-31,11,Friday,False
+EVT-0150,view,,OPS-004,HR Team,Operations,2024-03-30 16:19:00,590,Desktop,Sales,2024-03,2024-03-25/2024-03-31,16,Saturday,True
+EVT-0151,view,,OPS-020,HR Team,Operations,2024-04-01 12:43:00,383,Desktop,Sales,2024-04,2024-04-01/2024-04-07,12,Monday,False
+EVT-0152,download,budget template,IT-003,Reviewer,IT Support,2024-03-12 15:37:00,457,Tablet,Finance,2024-03,2024-03-11/2024-03-17,15,Tuesday,False
+EVT-0153,search,vendor invoice,OPS-004,Employee,Operations,2024-02-18 10:03:00,87,Desktop,Finance,2024-02,2024-02-12/2024-02-18,10,Sunday,True
+EVT-0154,view,recruitment process,OPS-001,Technical Support,Operations,2024-02-02 10:53:00,93,Desktop,IT,2024-02,2024-01-29/2024-02-04,10,Friday,False
+EVT-0155,search,recruitment process,TRN-010,Admin,Training Materials,2024-01-14 17:55:00,259,Tablet,Operations,2024-01,2024-01-08/2024-01-14,17,Sunday,True
+EVT-0156,download,appraisal,TRN-006,Employee,Training Materials,2024-02-18 14:26:00,350,Tablet,HR,2024-02,2024-02-12/2024-02-18,14,Sunday,True
+EVT-0157,download,,FIN-016,Admin,Finance,2024-01-29 18:45:00,406,Tablet,Marketing,2024-01,2024-01-29/2024-02-04,18,Monday,False
+EVT-0158,view,server down,TRN-018,Author,Training Materials,2024-02-07 15:11:00,106,Desktop,IT,2024-02,2024-02-05/2024-02-11,15,Wednesday,False
+EVT-0159,search,server down,TRN-006,Admin,Training Materials,2024-02-05 16:16:00,163,Desktop,Marketing,2024-02,2024-02-05/2024-02-11,16,Monday,False
+EVT-0160,download,wfh policy,HR-001,Author,HR Policies,2024-01-06 10:59:00,360,Tablet,HR,2024-01,2024-01-01/2024-01-07,10,Saturday,True
+EVT-0161,download,recruitment process,OPS-020,HR Team,Operations,2024-03-11 13:04:00,355,Tablet,IT,2024-03,2024-03-11/2024-03-17,13,Monday,False
+EVT-0162,search,phishing email,TRN-007,Author,Training Materials,2024-02-23 16:34:00,443,Desktop,Finance,2024-02,2024-02-19/2024-02-25,16,Friday,False
+EVT-0163,view,appraisal,OPS-014,Reviewer,Operations,2024-02-16 12:13:00,573,Mobile,Marketing,2024-02,2024-02-12/2024-02-18,12,Friday,False
+EVT-0164,search,,FIN-004,Reviewer,Finance,2024-02-27 11:57:00,279,Desktop,Sales,2024-02,2024-02-26/2024-03-03,11,Tuesday,False
+EVT-0165,search,mfa setup,INF-009,HR Team,Infrastructure,2024-04-02 12:01:00,559,Desktop,Marketing,2024-04,2024-04-01/2024-04-07,12,Tuesday,False
+EVT-0166,bookmark,,INF-018,Technical Support,Infrastructure,2024-01-25 13:32:00,114,Desktop,IT,2024-01,2024-01-22/2024-01-28,13,Thursday,False
+EVT-0167,search,recruitment process,TRN-009,Author,Training Materials,2024-03-26 18:49:00,248,Mobile,Engineering,2024-03,2024-03-25/2024-03-31,18,Tuesday,False
+EVT-0168,bookmark,onboarding checklist,IT-007,Employee,IT Support,2024-04-05 18:09:00,54,Mobile,Sales,2024-04,2024-04-01/2024-04-07,18,Friday,False
+EVT-0169,search,,HR-005,Author,HR Policies,2024-04-11 12:35:00,102,Tablet,Engineering,2024-04,2024-04-08/2024-04-14,12,Thursday,False
+EVT-0170,download,appraisal,OPS-017,Admin,Operations,2024-03-21 14:27:00,353,Desktop,Operations,2024-03,2024-03-18/2024-03-24,14,Thursday,False
+EVT-0171,search,incident management,HR-016,HR Team,HR Policies,2024-01-09 17:02:00,104,Desktop,Marketing,2024-01,2024-01-08/2024-01-14,17,Tuesday,False
+EVT-0172,download,onboarding checklist,IT-018,Reviewer,IT Support,2024-04-07 15:24:00,434,Desktop,Operations,2024-04,2024-04-01/2024-04-07,15,Sunday,True
+EVT-0173,view,,TRN-009,Admin,Training Materials,2024-04-11 16:18:00,177,Desktop,Sales,2024-04,2024-04-08/2024-04-14,16,Thursday,False
+EVT-0174,download,server down,FIN-003,Employee,Finance,2024-03-11 16:09:00,156,Desktop,HR,2024-03,2024-03-11/2024-03-17,16,Monday,False
+EVT-0175,bookmark,teams installation,TRN-017,Employee,Training Materials,2024-02-09 11:47:00,382,Desktop,Operations,2024-02,2024-02-05/2024-02-11,11,Friday,False
+EVT-0176,view,,OPS-009,Author,Operations,2024-03-19 12:12:00,147,Desktop,Sales,2024-03,2024-03-18/2024-03-24,12,Tuesday,False
+EVT-0177,search,teams installation,OPS-010,HR Team,Operations,2024-02-29 18:35:00,104,Desktop,Sales,2024-02,2024-02-26/2024-03-03,18,Thursday,False
+EVT-0178,search,,IT-013,HR Team,IT Support,2024-03-03 13:22:00,161,Desktop,HR,2024-03,2024-02-26/2024-03-03,13,Sunday,True
+EVT-0179,search,backup procedure,TRN-020,Reviewer,Training Materials,2024-03-03 15:21:00,343,Tablet,IT,2024-03,2024-02-26/2024-03-03,15,Sunday,True
+EVT-0180,download,teams installation,TRN-013,Admin,Training Materials,2024-01-22 08:20:00,282,Desktop,Sales,2024-01,2024-01-22/2024-01-28,8,Monday,False
+EVT-0181,bookmark,,FIN-003,Reviewer,Finance,2024-01-18 18:46:00,369,Mobile,Operations,2024-01,2024-01-15/2024-01-21,18,Thursday,False
+EVT-0182,download,disaster recovery,INF-006,Employee,Infrastructure,2024-01-23 18:38:00,113,Desktop,Engineering,2024-01,2024-01-22/2024-01-28,18,Tuesday,False
+EVT-0183,view,,OPS-015,Technical Support,Operations,2024-01-10 09:57:00,49,Tablet,Sales,2024-01,2024-01-08/2024-01-14,9,Wednesday,False
+EVT-0184,bookmark,leave policy,OPS-005,Author,Operations,2024-01-05 16:16:00,586,Tablet,Operations,2024-01,2024-01-01/2024-01-07,16,Friday,False
+EVT-0185,view,budget template,FIN-020,Author,Finance,2024-04-08 17:46:00,327,Desktop,Operations,2024-04,2024-04-08/2024-04-14,17,Monday,False
+EVT-0186,search,performance review,TRN-006,HR Team,Training Materials,2024-01-02 18:15:00,199,Tablet,IT,2024-01,2024-01-01/2024-01-07,18,Tuesday,False
+EVT-0187,view,disaster recovery,IT-001,HR Team,IT Support,2024-03-25 10:47:00,525,Desktop,HR,2024-03,2024-03-25/2024-03-31,10,Monday,False
+EVT-0188,bookmark,,FIN-018,Reviewer,Finance,2024-02-17 11:02:00,241,Tablet,Engineering,2024-02,2024-02-12/2024-02-18,11,Saturday,True
+EVT-0189,bookmark,laptop slow,INF-010,Employee,Infrastructure,2024-01-06 18:20:00,135,Tablet,Sales,2024-01,2024-01-01/2024-01-07,18,Saturday,True
+EVT-0190,download,wfh policy,OPS-007,HR Team,Operations,2024-01-23 14:41:00,417,Desktop,Marketing,2024-01,2024-01-22/2024-01-28,14,Tuesday,False
+EVT-0191,search,budget template,OPS-015,Admin,Operations,2024-01-29 16:25:00,391,Desktop,Operations,2024-01,2024-01-29/2024-02-04,16,Monday,False
+EVT-0192,search,code of conduct,OPS-014,Author,Operations,2024-02-26 10:14:00,108,Tablet,Sales,2024-02,2024-02-26/2024-03-03,10,Monday,False
+EVT-0193,view,,IT-008,Reviewer,IT Support,2024-03-18 09:42:00,265,Mobile,Engineering,2024-03,2024-03-18/2024-03-24,9,Monday,False
+EVT-0194,search,mfa setup,FIN-013,Admin,Finance,2024-03-02 11:37:00,195,Mobile,HR,2024-03,2024-02-26/2024-03-03,11,Saturday,True
+EVT-0195,view,appraisal,HR-006,Author,HR Policies,2024-01-18 18:32:00,70,Tablet,IT,2024-01,2024-01-15/2024-01-21,18,Thursday,False
+EVT-0196,download,vpn not working,IT-002,HR Team,IT Support,2024-02-21 17:36:00,49,Desktop,HR,2024-02,2024-02-19/2024-02-25,17,Wednesday,False
+EVT-0197,bookmark,outlook not syncing,INF-018,Author,Infrastructure,2024-01-29 14:38:00,176,Tablet,Engineering,2024-01,2024-01-29/2024-02-04,14,Monday,False
+EVT-0198,download,,IT-004,Technical Support,IT Support,2024-02-13 15:38:00,100,Desktop,Operations,2024-02,2024-02-12/2024-02-18,15,Tuesday,False
+EVT-0199,search,,HR-017,HR Team,HR Policies,2024-03-05 18:26:00,183,Tablet,HR,2024-03,2024-03-04/2024-03-10,18,Tuesday,False
+EVT-0200,search,phishing email,TRN-001,HR Team,Training Materials,2024-03-05 09:05:00,523,Desktop,Marketing,2024-03,2024-03-04/2024-03-10,9,Tuesday,False
+EVT-0201,search,security training,OPS-006,Technical Support,Operations,2024-03-24 14:33:00,460,Desktop,Engineering,2024-03,2024-03-18/2024-03-24,14,Sunday,True
+EVT-0202,bookmark,,FIN-010,Admin,Finance,2024-04-11 14:22:00,130,Mobile,IT,2024-04,2024-04-08/2024-04-14,14,Thursday,False
+EVT-0203,view,wfh policy,TRN-002,Employee,Training Materials,2024-02-06 17:56:00,586,Mobile,Finance,2024-02,2024-02-05/2024-02-11,17,Tuesday,False
+EVT-0204,search,outlook not syncing,HR-001,Employee,HR Policies,2024-03-07 08:24:00,240,Desktop,Operations,2024-03,2024-03-04/2024-03-10,8,Thursday,False
+EVT-0205,view,laptop slow,HR-014,HR Team,HR Policies,2024-02-02 12:54:00,578,Mobile,Marketing,2024-02,2024-01-29/2024-02-04,12,Friday,False
+EVT-0206,download,laptop slow,TRN-019,Admin,Training Materials,2024-04-06 11:26:00,595,Tablet,Operations,2024-04,2024-04-01/2024-04-07,11,Saturday,True
+EVT-0207,bookmark,,INF-008,Reviewer,Infrastructure,2024-03-14 13:49:00,437,Desktop,Engineering,2024-03,2024-03-11/2024-03-17,13,Thursday,False
+EVT-0208,view,incident management,HR-016,Technical Support,HR Policies,2024-01-21 09:13:00,550,Mobile,Engineering,2024-01,2024-01-15/2024-01-21,9,Sunday,True
+EVT-0209,search,,OPS-003,Technical Support,Operations,2024-01-01 09:52:00,178,Mobile,Marketing,2024-01,2024-01-01/2024-01-07,9,Monday,False
+EVT-0210,search,,HR-012,Reviewer,HR Policies,2024-01-11 17:02:00,423,Mobile,Marketing,2024-01,2024-01-08/2024-01-14,17,Thursday,False
+EVT-0211,download,budget template,TRN-007,HR Team,Training Materials,2024-01-08 10:40:00,536,Mobile,HR,2024-01,2024-01-08/2024-01-14,10,Monday,False
+EVT-0212,download,,OPS-009,HR Team,Operations,2024-03-06 16:44:00,267,Tablet,IT,2024-03,2024-03-04/2024-03-10,16,Wednesday,False
+EVT-0213,download,,HR-005,Employee,HR Policies,2024-01-21 09:17:00,439,Desktop,Sales,2024-01,2024-01-15/2024-01-21,9,Sunday,True
+EVT-0214,view,payroll,INF-012,Technical Support,Infrastructure,2024-03-31 09:58:00,122,Tablet,Finance,2024-03,2024-03-25/2024-03-31,9,Sunday,True
+EVT-0215,download,server down,OPS-007,Reviewer,Operations,2024-01-29 17:12:00,495,Mobile,Marketing,2024-01,2024-01-29/2024-02-04,17,Monday,False
+EVT-0216,view,leave policy,IT-014,Employee,IT Support,2024-03-12 09:32:00,331,Desktop,HR,2024-03,2024-03-11/2024-03-17,9,Tuesday,False
+EVT-0217,download,performance review,IT-013,Admin,IT Support,2024-03-13 15:49:00,279,Desktop,Engineering,2024-03,2024-03-11/2024-03-17,15,Wednesday,False
+EVT-0218,bookmark,disaster recovery,FIN-008,Employee,Finance,2024-03-02 09:16:00,99,Mobile,Sales,2024-03,2024-02-26/2024-03-03,9,Saturday,True
+EVT-0219,view,appraisal,FIN-007,Admin,Finance,2024-02-15 16:34:00,39,Desktop,IT,2024-02,2024-02-12/2024-02-18,16,Thursday,False
+EVT-0220,bookmark,backup procedure,HR-012,Reviewer,HR Policies,2024-01-10 16:59:00,212,Mobile,Finance,2024-01,2024-01-08/2024-01-14,16,Wednesday,False
+EVT-0221,download,,IT-008,Technical Support,IT Support,2024-03-28 11:31:00,234,Desktop,Sales,2024-03,2024-03-25/2024-03-31,11,Thursday,False
+EVT-0222,download,,OPS-012,Author,Operations,2024-02-01 17:22:00,189,Desktop,HR,2024-02,2024-01-29/2024-02-04,17,Thursday,False
+EVT-0223,bookmark,password reset,FIN-007,HR Team,Finance,2024-01-06 15:23:00,352,Mobile,Marketing,2024-01,2024-01-01/2024-01-07,15,Saturday,True
+EVT-0224,view,wfh policy,TRN-003,HR Team,Training Materials,2024-02-05 14:14:00,161,Desktop,Marketing,2024-02,2024-02-05/2024-02-11,14,Monday,False
+EVT-0225,search,vendor invoice,TRN-002,Admin,Training Materials,2024-03-28 10:29:00,153,Tablet,Operations,2024-03,2024-03-25/2024-03-31,10,Thursday,False
+EVT-0226,search,,FIN-009,Author,Finance,2024-02-18 17:06:00,363,Desktop,Marketing,2024-02,2024-02-12/2024-02-18,17,Sunday,True
+EVT-0227,download,,IT-004,Admin,IT Support,2024-03-19 13:23:00,218,Mobile,Operations,2024-03,2024-03-18/2024-03-24,13,Tuesday,False
+EVT-0228,download,outlook not syncing,INF-014,Admin,Infrastructure,2024-02-05 15:11:00,164,Tablet,Sales,2024-02,2024-02-05/2024-02-11,15,Monday,False
+EVT-0229,search,appraisal,OPS-005,Author,Operations,2024-03-12 14:54:00,420,Desktop,IT,2024-03,2024-03-11/2024-03-17,14,Tuesday,False
+EVT-0230,bookmark,server down,HR-020,Author,HR Policies,2024-02-23 15:08:00,559,Tablet,Sales,2024-02,2024-02-19/2024-02-25,15,Friday,False
+EVT-0231,bookmark,mfa setup,OPS-001,HR Team,Operations,2024-03-13 08:25:00,131,Desktop,HR,2024-03,2024-03-11/2024-03-17,8,Wednesday,False
+EVT-0232,download,outlook not syncing,OPS-005,Technical Support,Operations,2024-01-13 15:47:00,372,Desktop,Finance,2024-01,2024-01-08/2024-01-14,15,Saturday,True
+EVT-0233,download,laptop slow,TRN-012,Admin,Training Materials,2024-01-16 13:55:00,233,Tablet,Marketing,2024-01,2024-01-15/2024-01-21,13,Tuesday,False
+EVT-0234,view,budget template,FIN-004,Reviewer,Finance,2024-02-15 13:43:00,552,Mobile,Engineering,2024-02,2024-02-12/2024-02-18,13,Thursday,False
+EVT-0235,search,server down,INF-018,Reviewer,Infrastructure,2024-02-29 18:09:00,201,Desktop,Operations,2024-02,2024-02-26/2024-03-03,18,Thursday,False
+EVT-0236,bookmark,budget template,TRN-019,Employee,Training Materials,2024-01-11 10:21:00,263,Desktop,Finance,2024-01,2024-01-08/2024-01-14,10,Thursday,False
+EVT-0237,download,budget template,IT-018,Admin,IT Support,2024-02-04 15:49:00,401,Tablet,Marketing,2024-02,2024-01-29/2024-02-04,15,Sunday,True
+EVT-0238,view,,INF-013,Employee,Infrastructure,2024-01-17 11:42:00,287,Desktop,IT,2024-01,2024-01-15/2024-01-21,11,Wednesday,False
+EVT-0239,search,,INF-011,Admin,Infrastructure,2024-03-11 08:01:00,436,Tablet,Engineering,2024-03,2024-03-11/2024-03-17,8,Monday,False
+EVT-0240,download,password reset,HR-014,Employee,HR Policies,2024-03-24 14:19:00,264,Desktop,Sales,2024-03,2024-03-18/2024-03-24,14,Sunday,True
+EVT-0241,view,,INF-017,Author,Infrastructure,2024-01-04 08:42:00,395,Desktop,Engineering,2024-01,2024-01-01/2024-01-07,8,Thursday,False
+EVT-0242,download,code of conduct,INF-020,Author,Infrastructure,2024-03-30 16:11:00,497,Tablet,Operations,2024-03,2024-03-25/2024-03-31,16,Saturday,True
+EVT-0243,download,performance review,FIN-002,Admin,Finance,2024-03-10 11:51:00,121,Mobile,Finance,2024-03,2024-03-04/2024-03-10,11,Sunday,True
+EVT-0244,download,,INF-013,Employee,Infrastructure,2024-01-01 16:52:00,169,Desktop,Finance,2024-01,2024-01-01/2024-01-07,16,Monday,False
+EVT-0245,search,code of conduct,TRN-009,Admin,Training Materials,2024-04-06 15:19:00,39,Mobile,Engineering,2024-04,2024-04-01/2024-04-07,15,Saturday,True
+EVT-0246,view,backup procedure,TRN-017,HR Team,Training Materials,2024-02-17 11:26:00,477,Mobile,IT,2024-02,2024-02-12/2024-02-18,11,Saturday,True
+EVT-0247,bookmark,phishing email,FIN-012,Author,Finance,2024-02-03 09:27:00,275,Tablet,Engineering,2024-02,2024-01-29/2024-02-04,9,Saturday,True
+EVT-0248,download,,OPS-004,Technical Support,Operations,2024-03-09 12:26:00,222,Desktop,IT,2024-03,2024-03-04/2024-03-10,12,Saturday,True
+EVT-0249,search,expense reimbursement,IT-018,HR Team,IT Support,2024-02-27 12:44:00,533,Desktop,Finance,2024-02,2024-02-26/2024-03-03,12,Tuesday,False
+EVT-0250,search,leave policy,HR-020,Employee,HR Policies,2024-01-24 09:18:00,305,Desktop,Sales,2024-01,2024-01-22/2024-01-28,9,Wednesday,False
+EVT-0251,search,,FIN-014,Author,Finance,2024-01-02 15:13:00,380,Mobile,Finance,2024-01,2024-01-01/2024-01-07,15,Tuesday,False
+EVT-0252,bookmark,code of conduct,INF-008,Employee,Infrastructure,2024-02-12 09:53:00,179,Desktop,Finance,2024-02,2024-02-12/2024-02-18,9,Monday,False
+EVT-0253,search,recruitment process,INF-011,Author,Infrastructure,2024-01-25 12:52:00,420,Desktop,HR,2024-01,2024-01-22/2024-01-28,12,Thursday,False
+EVT-0254,view,recruitment process,FIN-012,Admin,Finance,2024-02-01 08:12:00,501,Desktop,Marketing,2024-02,2024-01-29/2024-02-04,8,Thursday,False
+EVT-0255,bookmark,incident management,IT-007,Reviewer,IT Support,2024-02-11 10:40:00,73,Tablet,Marketing,2024-02,2024-02-05/2024-02-11,10,Sunday,True
+EVT-0256,bookmark,onboarding checklist,IT-013,Author,IT Support,2024-02-16 08:55:00,253,Desktop,IT,2024-02,2024-02-12/2024-02-18,8,Friday,False
+EVT-0257,download,,INF-016,Reviewer,Infrastructure,2024-03-15 09:25:00,278,Desktop,HR,2024-03,2024-03-11/2024-03-17,9,Friday,False
+EVT-0258,bookmark,teams installation,OPS-001,Author,Operations,2024-02-17 09:15:00,191,Mobile,HR,2024-02,2024-02-12/2024-02-18,9,Saturday,True
+EVT-0259,download,incident management,TRN-020,Technical Support,Training Materials,2024-01-08 08:22:00,187,Tablet,Engineering,2024-01,2024-01-08/2024-01-14,8,Monday,False
+EVT-0260,bookmark,,HR-017,HR Team,HR Policies,2024-04-10 18:48:00,385,Mobile,Sales,2024-04,2024-04-08/2024-04-14,18,Wednesday,False
+EVT-0261,bookmark,outlook not syncing,HR-003,Author,HR Policies,2024-02-02 08:31:00,478,Tablet,Finance,2024-02,2024-01-29/2024-02-04,8,Friday,False
+EVT-0262,bookmark,,FIN-010,Author,Finance,2024-03-10 13:20:00,509,Desktop,Engineering,2024-03,2024-03-04/2024-03-10,13,Sunday,True
+EVT-0263,view,,OPS-018,Author,Operations,2024-02-27 12:52:00,299,Tablet,Finance,2024-02,2024-02-26/2024-03-03,12,Tuesday,False
+EVT-0264,bookmark,disaster recovery,HR-001,Employee,HR Policies,2024-03-20 13:49:00,274,Desktop,Sales,2024-03,2024-03-18/2024-03-24,13,Wednesday,False
+EVT-0265,bookmark,,FIN-005,Technical Support,Finance,2024-03-04 16:09:00,319,Desktop,Operations,2024-03,2024-03-04/2024-03-10,16,Monday,False
+EVT-0266,search,,INF-002,Technical Support,Infrastructure,2024-01-09 08:53:00,162,Desktop,Engineering,2024-01,2024-01-08/2024-01-14,8,Tuesday,False
+EVT-0267,search,vpn not working,IT-006,Employee,IT Support,2024-01-05 17:41:00,427,Mobile,Marketing,2024-01,2024-01-01/2024-01-07,17,Friday,False
+EVT-0268,download,,FIN-010,Author,Finance,2024-03-18 09:00:00,243,Mobile,Engineering,2024-03,2024-03-18/2024-03-24,9,Monday,False
+EVT-0269,search,password reset,INF-020,Technical Support,Infrastructure,2024-02-23 13:50:00,89,Tablet,Finance,2024-02,2024-02-19/2024-02-25,13,Friday,False
+EVT-0270,search,performance review,HR-006,Employee,HR Policies,2024-01-28 16:06:00,133,Desktop,Marketing,2024-01,2024-01-22/2024-01-28,16,Sunday,True
+EVT-0271,view,payroll,IT-005,Author,IT Support,2024-03-13 18:11:00,455,Desktop,Engineering,2024-03,2024-03-11/2024-03-17,18,Wednesday,False
+EVT-0272,download,budget template,TRN-014,Technical Support,Training Materials,2024-03-26 14:56:00,136,Desktop,Engineering,2024-03,2024-03-25/2024-03-31,14,Tuesday,False
+EVT-0273,bookmark,phishing email,TRN-011,Technical Support,Training Materials,2024-01-21 16:38:00,483,Desktop,Finance,2024-01,2024-01-15/2024-01-21,16,Sunday,True
+EVT-0274,download,security training,INF-002,Technical Support,Infrastructure,2024-02-25 13:38:00,276,Tablet,Marketing,2024-02,2024-02-19/2024-02-25,13,Sunday,True
+EVT-0275,download,outlook not syncing,INF-009,Admin,Infrastructure,2024-02-27 14:00:00,65,Desktop,Marketing,2024-02,2024-02-26/2024-03-03,14,Tuesday,False
+EVT-0276,view,leave policy,TRN-007,Reviewer,Training Materials,2024-01-01 12:14:00,249,Desktop,HR,2024-01,2024-01-01/2024-01-07,12,Monday,False
+EVT-0277,download,recruitment process,OPS-006,HR Team,Operations,2024-03-12 17:59:00,188,Desktop,HR,2024-03,2024-03-11/2024-03-17,17,Tuesday,False
+EVT-0278,view,,INF-006,Reviewer,Infrastructure,2024-03-15 11:14:00,292,Desktop,HR,2024-03,2024-03-11/2024-03-17,11,Friday,False
+EVT-0279,view,teams installation,INF-012,Technical Support,Infrastructure,2024-02-11 15:11:00,529,Tablet,Engineering,2024-02,2024-02-05/2024-02-11,15,Sunday,True
+EVT-0280,download,,TRN-017,HR Team,Training Materials,2024-02-18 09:49:00,87,Desktop,Finance,2024-02,2024-02-12/2024-02-18,9,Sunday,True
+EVT-0281,search,vendor invoice,INF-014,Author,Infrastructure,2024-04-05 18:54:00,41,Mobile,HR,2024-04,2024-04-01/2024-04-07,18,Friday,False
+EVT-0282,search,backup procedure,TRN-008,HR Team,Training Materials,2024-01-20 13:32:00,256,Desktop,HR,2024-01,2024-01-15/2024-01-21,13,Saturday,True
+EVT-0283,bookmark,incident management,FIN-014,HR Team,Finance,2024-03-14 16:05:00,257,Mobile,Finance,2024-03,2024-03-11/2024-03-17,16,Thursday,False
+EVT-0284,view,payroll,HR-019,Admin,HR Policies,2024-03-14 08:35:00,438,Desktop,HR,2024-03,2024-03-11/2024-03-17,8,Thursday,False
+EVT-0285,bookmark,payroll,TRN-005,Author,Training Materials,2024-04-07 10:30:00,232,Mobile,Operations,2024-04,2024-04-01/2024-04-07,10,Sunday,True
+EVT-0286,view,budget template,TRN-014,Technical Support,Training Materials,2024-03-08 11:15:00,103,Desktop,Engineering,2024-03,2024-03-04/2024-03-10,11,Friday,False
+EVT-0287,search,,INF-002,Admin,Infrastructure,2024-02-24 13:22:00,225,Desktop,Finance,2024-02,2024-02-19/2024-02-25,13,Saturday,True
+EVT-0288,search,gst filing,FIN-004,Author,Finance,2024-02-14 17:52:00,482,Tablet,IT,2024-02,2024-02-12/2024-02-18,17,Wednesday,False
+EVT-0289,view,,HR-006,Reviewer,HR Policies,2024-01-20 09:07:00,85,Desktop,Marketing,2024-01,2024-01-15/2024-01-21,9,Saturday,True
+EVT-0290,download,,OPS-012,Technical Support,Operations,2024-04-12 09:19:00,490,Mobile,HR,2024-04,2024-04-08/2024-04-14,9,Friday,False
+EVT-0291,view,,IT-007,HR Team,IT Support,2024-04-06 12:35:00,524,Tablet,Sales,2024-04,2024-04-01/2024-04-07,12,Saturday,True
+EVT-0292,search,expense reimbursement,FIN-009,Technical Support,Finance,2024-03-08 08:16:00,204,Desktop,Finance,2024-03,2024-03-04/2024-03-10,8,Friday,False
+EVT-0293,download,,OPS-002,Technical Support,Operations,2024-01-02 09:24:00,307,Desktop,Engineering,2024-01,2024-01-01/2024-01-07,9,Tuesday,False
+EVT-0294,download,onboarding checklist,HR-003,Technical Support,HR Policies,2024-02-19 11:24:00,550,Desktop,Finance,2024-02,2024-02-19/2024-02-25,11,Monday,False
+EVT-0295,search,,OPS-011,HR Team,Operations,2024-02-28 16:59:00,52,Desktop,IT,2024-02,2024-02-26/2024-03-03,16,Wednesday,False
+EVT-0296,download,performance review,IT-020,Technical Support,IT Support,2024-01-21 08:22:00,390,Desktop,Sales,2024-01,2024-01-15/2024-01-21,8,Sunday,True
+EVT-0297,download,backup procedure,IT-011,Technical Support,IT Support,2024-02-02 14:56:00,60,Tablet,Finance,2024-02,2024-01-29/2024-02-04,14,Friday,False
+EVT-0298,download,appraisal,HR-020,Technical Support,HR Policies,2024-01-18 09:46:00,421,Tablet,Sales,2024-01,2024-01-15/2024-01-21,9,Thursday,False
+EVT-0299,view,gst filing,OPS-012,HR Team,Operations,2024-01-20 14:19:00,367,Mobile,Marketing,2024-01,2024-01-15/2024-01-21,14,Saturday,True
+EVT-0300,view,expense reimbursement,IT-007,Technical Support,IT Support,2024-04-12 11:55:00,171,Desktop,Sales,2024-04,2024-04-08/2024-04-14,11,Friday,False
+EVT-0301,view,access denied,OPS-016,Author,Operations,2024-03-24 17:58:00,191,Desktop,HR,2024-03,2024-03-18/2024-03-24,17,Sunday,True
+EVT-0302,search,,TRN-009,Author,Training Materials,2024-04-03 08:48:00,356,Mobile,Operations,2024-04,2024-04-01/2024-04-07,8,Wednesday,False
+EVT-0303,download,,INF-017,Author,Infrastructure,2024-01-14 10:11:00,56,Tablet,Marketing,2024-01,2024-01-08/2024-01-14,10,Sunday,True
+EVT-0304,view,wfh policy,TRN-018,Author,Training Materials,2024-03-28 08:22:00,111,Mobile,IT,2024-03,2024-03-25/2024-03-31,8,Thursday,False
+EVT-0305,bookmark,performance review,OPS-009,Reviewer,Operations,2024-01-24 14:31:00,515,Desktop,IT,2024-01,2024-01-22/2024-01-28,14,Wednesday,False
+EVT-0306,search,outlook not syncing,IT-009,Employee,IT Support,2024-02-04 14:14:00,237,Desktop,HR,2024-02,2024-01-29/2024-02-04,14,Sunday,True
+EVT-0307,bookmark,phishing email,OPS-019,Admin,Operations,2024-03-29 13:55:00,498,Desktop,Operations,2024-03,2024-03-25/2024-03-31,13,Friday,False
+EVT-0308,search,payroll,FIN-020,Admin,Finance,2024-04-02 13:25:00,579,Tablet,Sales,2024-04,2024-04-01/2024-04-07,13,Tuesday,False
+EVT-0309,search,access denied,OPS-001,Admin,Operations,2024-02-28 08:56:00,281,Tablet,Marketing,2024-02,2024-02-26/2024-03-03,8,Wednesday,False
+EVT-0310,search,payroll,FIN-015,HR Team,Finance,2024-04-07 18:03:00,224,Desktop,Operations,2024-04,2024-04-01/2024-04-07,18,Sunday,True
+EVT-0311,download,payroll,OPS-014,Reviewer,Operations,2024-02-29 10:27:00,331,Tablet,HR,2024-02,2024-02-26/2024-03-03,10,Thursday,False
+EVT-0312,view,access denied,TRN-007,Technical Support,Training Materials,2024-02-27 09:46:00,542,Desktop,IT,2024-02,2024-02-26/2024-03-03,9,Tuesday,False
+EVT-0313,view,recruitment process,TRN-015,Reviewer,Training Materials,2024-02-27 08:11:00,494,Tablet,Sales,2024-02,2024-02-26/2024-03-03,8,Tuesday,False
+EVT-0314,bookmark,,OPS-013,Reviewer,Operations,2024-03-29 18:58:00,197,Desktop,HR,2024-03,2024-03-25/2024-03-31,18,Friday,False
+EVT-0315,bookmark,onboarding checklist,FIN-011,Employee,Finance,2024-03-08 14:46:00,553,Tablet,IT,2024-03,2024-03-04/2024-03-10,14,Friday,False
+EVT-0316,bookmark,,TRN-011,Author,Training Materials,2024-02-12 17:55:00,183,Desktop,Engineering,2024-02,2024-02-12/2024-02-18,17,Monday,False
+EVT-0317,search,expense reimbursement,IT-003,Reviewer,IT Support,2024-04-03 15:18:00,215,Desktop,IT,2024-04,2024-04-01/2024-04-07,15,Wednesday,False
+EVT-0318,download,,HR-001,Admin,HR Policies,2024-03-04 16:51:00,35,Tablet,Operations,2024-03,2024-03-04/2024-03-10,16,Monday,False
+EVT-0319,bookmark,appraisal,IT-008,Admin,IT Support,2024-01-11 17:38:00,36,Desktop,Marketing,2024-01,2024-01-08/2024-01-14,17,Thursday,False
+EVT-0320,view,,TRN-020,Author,Training Materials,2024-01-08 18:22:00,67,Desktop,Engineering,2024-01,2024-01-08/2024-01-14,18,Monday,False
+EVT-0321,download,vpn not working,FIN-006,Employee,Finance,2024-01-07 09:26:00,212,Desktop,Sales,2024-01,2024-01-01/2024-01-07,9,Sunday,True
+EVT-0322,view,backup procedure,TRN-019,Technical Support,Training Materials,2024-03-15 13:59:00,66,Desktop,Engineering,2024-03,2024-03-11/2024-03-17,13,Friday,False
+EVT-0323,download,backup procedure,INF-002,Employee,Infrastructure,2024-04-07 14:53:00,593,Desktop,Finance,2024-04,2024-04-01/2024-04-07,14,Sunday,True
+EVT-0324,search,code of conduct,HR-018,Reviewer,HR Policies,2024-02-12 16:26:00,567,Desktop,Sales,2024-02,2024-02-12/2024-02-18,16,Monday,False
+EVT-0325,search,,TRN-019,Technical Support,Training Materials,2024-03-21 16:05:00,525,Tablet,Engineering,2024-03,2024-03-18/2024-03-24,16,Thursday,False
+EVT-0326,bookmark,access denied,IT-017,Reviewer,IT Support,2024-02-03 16:36:00,392,Desktop,Marketing,2024-02,2024-01-29/2024-02-04,16,Saturday,True
+EVT-0327,bookmark,teams installation,TRN-004,Author,Training Materials,2024-03-19 11:45:00,327,Desktop,HR,2024-03,2024-03-18/2024-03-24,11,Tuesday,False
+EVT-0328,bookmark,onboarding checklist,HR-004,Employee,HR Policies,2024-04-04 11:51:00,454,Mobile,HR,2024-04,2024-04-01/2024-04-07,11,Thursday,False
+EVT-0329,view,,INF-005,Author,Infrastructure,2024-03-29 12:16:00,99,Desktop,Finance,2024-03,2024-03-25/2024-03-31,12,Friday,False
+EVT-0330,download,performance review,TRN-011,Employee,Training Materials,2024-03-28 13:21:00,435,Tablet,Marketing,2024-03,2024-03-25/2024-03-31,13,Thursday,False
+EVT-0331,view,,OPS-007,Reviewer,Operations,2024-03-27 15:58:00,515,Desktop,Sales,2024-03,2024-03-25/2024-03-31,15,Wednesday,False
+EVT-0332,view,expense reimbursement,TRN-002,HR Team,Training Materials,2024-02-12 15:50:00,453,Desktop,Engineering,2024-02,2024-02-12/2024-02-18,15,Monday,False
+EVT-0333,download,performance review,IT-019,Employee,IT Support,2024-01-27 17:43:00,369,Desktop,HR,2024-01,2024-01-22/2024-01-28,17,Saturday,True
+EVT-0334,search,expense reimbursement,IT-016,Admin,IT Support,2024-03-21 16:53:00,199,Tablet,Marketing,2024-03,2024-03-18/2024-03-24,16,Thursday,False
+EVT-0335,search,payroll,IT-004,Reviewer,IT Support,2024-03-31 13:45:00,62,Desktop,Operations,2024-03,2024-03-25/2024-03-31,13,Sunday,True
+EVT-0336,view,password reset,TRN-004,Reviewer,Training Materials,2024-01-28 16:19:00,209,Desktop,Finance,2024-01,2024-01-22/2024-01-28,16,Sunday,True
+EVT-0337,view,vpn not working,FIN-020,Admin,Finance,2024-03-05 08:51:00,524,Tablet,IT,2024-03,2024-03-04/2024-03-10,8,Tuesday,False
+EVT-0338,bookmark,outlook not syncing,INF-004,HR Team,Infrastructure,2024-02-09 13:09:00,130,Tablet,Sales,2024-02,2024-02-05/2024-02-11,13,Friday,False
+EVT-0339,search,expense reimbursement,IT-007,Technical Support,IT Support,2024-03-07 09:00:00,348,Desktop,Sales,2024-03,2024-03-04/2024-03-10,9,Thursday,False
+EVT-0340,search,gst filing,OPS-012,Employee,Operations,2024-01-14 16:49:00,349,Desktop,Marketing,2024-01,2024-01-08/2024-01-14,16,Sunday,True
+EVT-0341,view,recruitment process,IT-020,Author,IT Support,2024-02-06 12:34:00,356,Mobile,Sales,2024-02,2024-02-05/2024-02-11,12,Tuesday,False
+EVT-0342,view,,IT-015,Employee,IT Support,2024-01-02 17:35:00,556,Desktop,IT,2024-01,2024-01-01/2024-01-07,17,Tuesday,False
+EVT-0343,download,,INF-005,Technical Support,Infrastructure,2024-04-12 12:36:00,280,Desktop,HR,2024-04,2024-04-08/2024-04-14,12,Friday,False
+EVT-0344,download,backup procedure,TRN-019,Employee,Training Materials,2024-01-17 08:30:00,81,Desktop,Operations,2024-01,2024-01-15/2024-01-21,8,Wednesday,False
+EVT-0345,bookmark,vpn not working,HR-012,Technical Support,HR Policies,2024-03-17 17:40:00,486,Tablet,Finance,2024-03,2024-03-11/2024-03-17,17,Sunday,True
+EVT-0346,view,backup procedure,INF-003,Technical Support,Infrastructure,2024-04-13 16:05:00,506,Tablet,IT,2024-04,2024-04-08/2024-04-14,16,Saturday,True
+EVT-0347,bookmark,,OPS-005,Reviewer,Operations,2024-03-28 18:45:00,506,Mobile,IT,2024-03,2024-03-25/2024-03-31,18,Thursday,False
+EVT-0348,download,appraisal,HR-019,Admin,HR Policies,2024-01-24 18:21:00,362,Mobile,Operations,2024-01,2024-01-22/2024-01-28,18,Wednesday,False
+EVT-0349,bookmark,,HR-009,Admin,HR Policies,2024-02-29 10:18:00,386,Tablet,Marketing,2024-02,2024-02-26/2024-03-03,10,Thursday,False
+EVT-0350,search,expense reimbursement,TRN-006,Technical Support,Training Materials,2024-04-11 09:20:00,599,Desktop,Engineering,2024-04,2024-04-08/2024-04-14,9,Thursday,False
+EVT-0351,bookmark,backup procedure,TRN-009,Admin,Training Materials,2024-01-31 17:15:00,591,Desktop,Operations,2024-01,2024-01-29/2024-02-04,17,Wednesday,False
+EVT-0352,download,,HR-009,Technical Support,HR Policies,2024-03-16 14:50:00,475,Tablet,Engineering,2024-03,2024-03-11/2024-03-17,14,Saturday,True
+EVT-0353,view,,TRN-010,Technical Support,Training Materials,2024-01-10 17:53:00,528,Desktop,Marketing,2024-01,2024-01-08/2024-01-14,17,Wednesday,False
+EVT-0354,download,gst filing,INF-020,Admin,Infrastructure,2024-01-23 12:25:00,101,Tablet,HR,2024-01,2024-01-22/2024-01-28,12,Tuesday,False
+EVT-0355,bookmark,incident management,OPS-005,Technical Support,Operations,2024-03-25 08:05:00,252,Desktop,Marketing,2024-03,2024-03-25/2024-03-31,8,Monday,False
+EVT-0356,search,recruitment process,FIN-002,Technical Support,Finance,2024-01-20 15:34:00,328,Mobile,Marketing,2024-01,2024-01-15/2024-01-21,15,Saturday,True
+EVT-0357,view,,INF-018,Reviewer,Infrastructure,2024-02-08 17:50:00,341,Mobile,Sales,2024-02,2024-02-05/2024-02-11,17,Thursday,False
+EVT-0358,search,laptop slow,HR-012,HR Team,HR Policies,2024-02-21 10:54:00,331,Desktop,Finance,2024-02,2024-02-19/2024-02-25,10,Wednesday,False
+EVT-0359,search,security training,HR-007,Reviewer,HR Policies,2024-01-15 12:55:00,61,Desktop,Operations,2024-01,2024-01-15/2024-01-21,12,Monday,False
+EVT-0360,bookmark,access denied,TRN-016,Technical Support,Training Materials,2024-02-18 14:24:00,475,Tablet,IT,2024-02,2024-02-12/2024-02-18,14,Sunday,True
+EVT-0361,bookmark,,IT-003,HR Team,IT Support,2024-02-19 13:53:00,457,Desktop,Finance,2024-02,2024-02-19/2024-02-25,13,Monday,False
+EVT-0362,view,,HR-017,Technical Support,HR Policies,2024-01-03 10:46:00,528,Mobile,IT,2024-01,2024-01-01/2024-01-07,10,Wednesday,False
+EVT-0363,bookmark,password reset,HR-018,Technical Support,HR Policies,2024-03-18 14:39:00,214,Mobile,Marketing,2024-03,2024-03-18/2024-03-24,14,Monday,False
+EVT-0364,bookmark,vendor invoice,TRN-011,Author,Training Materials,2024-01-24 14:38:00,37,Tablet,Operations,2024-01,2024-01-22/2024-01-28,14,Wednesday,False
+EVT-0365,download,server down,IT-011,HR Team,IT Support,2024-03-14 13:02:00,68,Tablet,Operations,2024-03,2024-03-11/2024-03-17,13,Thursday,False
+EVT-0366,search,access denied,INF-008,Technical Support,Infrastructure,2024-01-11 10:46:00,569,Desktop,Operations,2024-01,2024-01-08/2024-01-14,10,Thursday,False
+EVT-0367,search,,HR-011,Technical Support,HR Policies,2024-04-04 18:42:00,109,Tablet,Engineering,2024-04,2024-04-01/2024-04-07,18,Thursday,False
+EVT-0368,search,teams installation,IT-020,HR Team,IT Support,2024-04-09 08:30:00,494,Tablet,Operations,2024-04,2024-04-08/2024-04-14,8,Tuesday,False
+EVT-0369,download,teams installation,FIN-014,Reviewer,Finance,2024-02-07 10:02:00,341,Tablet,Finance,2024-02,2024-02-05/2024-02-11,10,Wednesday,False
+EVT-0370,bookmark,vpn not working,FIN-001,HR Team,Finance,2024-01-07 18:18:00,57,Desktop,Operations,2024-01,2024-01-01/2024-01-07,18,Sunday,True
+EVT-0371,search,password reset,HR-017,Reviewer,HR Policies,2024-02-02 10:39:00,317,Desktop,Engineering,2024-02,2024-01-29/2024-02-04,10,Friday,False
+EVT-0372,search,wfh policy,HR-002,HR Team,HR Policies,2024-04-04 10:42:00,487,Desktop,Engineering,2024-04,2024-04-01/2024-04-07,10,Thursday,False
+EVT-0373,view,phishing email,IT-014,HR Team,IT Support,2024-01-05 13:05:00,178,Tablet,Engineering,2024-01,2024-01-01/2024-01-07,13,Friday,False
+EVT-0374,bookmark,expense reimbursement,OPS-008,Admin,Operations,2024-04-08 14:15:00,480,Desktop,IT,2024-04,2024-04-08/2024-04-14,14,Monday,False
+EVT-0375,download,,FIN-014,Reviewer,Finance,2024-04-06 09:03:00,201,Mobile,Operations,2024-04,2024-04-01/2024-04-07,9,Saturday,True
+EVT-0376,bookmark,code of conduct,IT-019,HR Team,IT Support,2024-01-30 14:43:00,429,Mobile,Finance,2024-01,2024-01-29/2024-02-04,14,Tuesday,False
+EVT-0377,bookmark,,TRN-008,Admin,Training Materials,2024-02-18 18:20:00,572,Desktop,HR,2024-02,2024-02-12/2024-02-18,18,Sunday,True
+EVT-0378,download,security training,FIN-002,Admin,Finance,2024-03-19 18:54:00,309,Desktop,Finance,2024-03,2024-03-18/2024-03-24,18,Tuesday,False
+EVT-0379,search,,OPS-003,HR Team,Operations,2024-02-20 15:49:00,277,Tablet,Engineering,2024-02,2024-02-19/2024-02-25,15,Tuesday,False
+EVT-0380,download,outlook not syncing,TRN-007,Author,Training Materials,2024-02-10 16:00:00,38,Desktop,HR,2024-02,2024-02-05/2024-02-11,16,Saturday,True
+EVT-0381,search,vendor invoice,HR-013,Reviewer,HR Policies,2024-01-29 12:16:00,227,Desktop,HR,2024-01,2024-01-29/2024-02-04,12,Monday,False
+EVT-0382,search,gst filing,HR-012,Technical Support,HR Policies,2024-01-28 17:40:00,154,Desktop,HR,2024-01,2024-01-22/2024-01-28,17,Sunday,True
+EVT-0383,bookmark,gst filing,HR-017,Technical Support,HR Policies,2024-03-13 10:57:00,143,Desktop,Finance,2024-03,2024-03-11/2024-03-17,10,Wednesday,False
+EVT-0384,search,backup procedure,INF-020,Reviewer,Infrastructure,2024-04-08 14:44:00,361,Desktop,IT,2024-04,2024-04-08/2024-04-14,14,Monday,False
+EVT-0385,download,recruitment process,HR-010,Admin,HR Policies,2024-02-19 13:03:00,294,Desktop,IT,2024-02,2024-02-19/2024-02-25,13,Monday,False
+EVT-0386,bookmark,disaster recovery,HR-009,Author,HR Policies,2024-03-19 14:11:00,533,Desktop,IT,2024-03,2024-03-18/2024-03-24,14,Tuesday,False
+EVT-0387,bookmark,,FIN-019,Technical Support,Finance,2024-01-14 15:45:00,295,Desktop,HR,2024-01,2024-01-08/2024-01-14,15,Sunday,True
+EVT-0388,download,password reset,HR-010,Employee,HR Policies,2024-03-04 10:41:00,30,Desktop,Sales,2024-03,2024-03-04/2024-03-10,10,Monday,False
+EVT-0389,view,payroll,IT-015,Admin,IT Support,2024-03-14 08:32:00,532,Mobile,Operations,2024-03,2024-03-11/2024-03-17,8,Thursday,False
+EVT-0390,search,payroll,OPS-009,Employee,Operations,2024-02-19 15:07:00,578,Desktop,Finance,2024-02,2024-02-19/2024-02-25,15,Monday,False
+EVT-0391,bookmark,,IT-019,Technical Support,IT Support,2024-01-12 13:34:00,378,Desktop,Engineering,2024-01,2024-01-08/2024-01-14,13,Friday,False
+EVT-0392,download,disaster recovery,FIN-018,Author,Finance,2024-03-11 08:24:00,225,Desktop,Sales,2024-03,2024-03-11/2024-03-17,8,Monday,False
+EVT-0393,search,payroll,OPS-015,Reviewer,Operations,2024-03-03 09:56:00,478,Desktop,IT,2024-03,2024-02-26/2024-03-03,9,Sunday,True
+EVT-0394,search,vpn not working,IT-005,HR Team,IT Support,2024-01-31 15:24:00,94,Tablet,Sales,2024-01,2024-01-29/2024-02-04,15,Wednesday,False
+EVT-0395,bookmark,backup procedure,TRN-004,Employee,Training Materials,2024-01-05 13:03:00,375,Desktop,Operations,2024-01,2024-01-01/2024-01-07,13,Friday,False
+EVT-0396,bookmark,onboarding checklist,IT-008,HR Team,IT Support,2024-01-20 17:14:00,103,Desktop,Sales,2024-01,2024-01-15/2024-01-21,17,Saturday,True
+EVT-0397,search,expense reimbursement,TRN-003,HR Team,Training Materials,2024-01-06 11:44:00,163,Desktop,IT,2024-01,2024-01-01/2024-01-07,11,Saturday,True
+EVT-0398,download,budget template,HR-007,Employee,HR Policies,2024-02-28 17:10:00,95,Desktop,HR,2024-02,2024-02-26/2024-03-03,17,Wednesday,False
+EVT-0399,view,,TRN-017,Author,Training Materials,2024-02-24 13:51:00,441,Desktop,HR,2024-02,2024-02-19/2024-02-25,13,Saturday,True
+EVT-0400,view,incident management,TRN-014,Author,Training Materials,2024-04-07 08:37:00,207,Desktop,HR,2024-04,2024-04-01/2024-04-07,8,Sunday,True
+EVT-0401,view,onboarding checklist,IT-016,Author,IT Support,2024-03-30 13:35:00,198,Mobile,IT,2024-03,2024-03-25/2024-03-31,13,Saturday,True
+EVT-0402,view,,HR-006,Technical Support,HR Policies,2024-03-19 14:49:00,191,Desktop,Operations,2024-03,2024-03-18/2024-03-24,14,Tuesday,False
+EVT-0403,search,,HR-001,Employee,HR Policies,2024-03-31 18:37:00,320,Mobile,Sales,2024-03,2024-03-25/2024-03-31,18,Sunday,True
+EVT-0404,view,,TRN-001,Technical Support,Training Materials,2024-02-04 16:28:00,451,Desktop,IT,2024-02,2024-01-29/2024-02-04,16,Sunday,True
+EVT-0405,search,gst filing,FIN-009,Technical Support,Finance,2024-03-04 17:05:00,338,Desktop,Operations,2024-03,2024-03-04/2024-03-10,17,Monday,False
+EVT-0406,view,,TRN-012,HR Team,Training Materials,2024-01-13 17:23:00,582,Tablet,IT,2024-01,2024-01-08/2024-01-14,17,Saturday,True
+EVT-0407,view,,FIN-019,Author,Finance,2024-01-15 10:43:00,515,Mobile,IT,2024-01,2024-01-15/2024-01-21,10,Monday,False
+EVT-0408,search,,FIN-006,Reviewer,Finance,2024-02-06 11:27:00,287,Desktop,Marketing,2024-02,2024-02-05/2024-02-11,11,Tuesday,False
+EVT-0409,search,,INF-019,Employee,Infrastructure,2024-03-09 10:10:00,59,Mobile,Marketing,2024-03,2024-03-04/2024-03-10,10,Saturday,True
+EVT-0410,view,onboarding checklist,HR-010,HR Team,HR Policies,2024-03-15 13:26:00,233,Desktop,IT,2024-03,2024-03-11/2024-03-17,13,Friday,False
+EVT-0411,download,,HR-015,Author,HR Policies,2024-04-04 14:55:00,234,Mobile,IT,2024-04,2024-04-01/2024-04-07,14,Thursday,False
+EVT-0412,bookmark,,TRN-001,Admin,Training Materials,2024-01-19 11:59:00,495,Desktop,Operations,2024-01,2024-01-15/2024-01-21,11,Friday,False
+EVT-0413,bookmark,laptop slow,HR-018,Technical Support,HR Policies,2024-02-15 12:12:00,373,Desktop,HR,2024-02,2024-02-12/2024-02-18,12,Thursday,False
+EVT-0414,search,,TRN-013,Employee,Training Materials,2024-02-29 15:26:00,205,Desktop,IT,2024-02,2024-02-26/2024-03-03,15,Thursday,False
+EVT-0415,view,backup procedure,TRN-018,Technical Support,Training Materials,2024-03-19 10:36:00,596,Desktop,HR,2024-03,2024-03-18/2024-03-24,10,Tuesday,False
+EVT-0416,bookmark,vendor invoice,OPS-010,Author,Operations,2024-03-16 15:53:00,503,Desktop,HR,2024-03,2024-03-11/2024-03-17,15,Saturday,True
+EVT-0417,view,,INF-015,Admin,Infrastructure,2024-03-15 11:57:00,182,Tablet,HR,2024-03,2024-03-11/2024-03-17,11,Friday,False
+EVT-0418,search,vendor invoice,HR-006,Technical Support,HR Policies,2024-04-08 16:02:00,465,Tablet,Operations,2024-04,2024-04-08/2024-04-14,16,Monday,False
+EVT-0419,search,code of conduct,OPS-004,Author,Operations,2024-01-11 16:48:00,42,Mobile,IT,2024-01,2024-01-08/2024-01-14,16,Thursday,False
+EVT-0420,download,,INF-006,Employee,Infrastructure,2024-01-03 15:42:00,342,Desktop,Sales,2024-01,2024-01-01/2024-01-07,15,Wednesday,False
+EVT-0421,search,disaster recovery,OPS-010,Admin,Operations,2024-04-08 10:55:00,445,Desktop,Engineering,2024-04,2024-04-08/2024-04-14,10,Monday,False
+EVT-0422,bookmark,laptop slow,FIN-001,Employee,Finance,2024-03-21 09:24:00,370,Tablet,HR,2024-03,2024-03-18/2024-03-24,9,Thursday,False
+EVT-0423,download,backup procedure,INF-015,HR Team,Infrastructure,2024-03-10 17:50:00,242,Desktop,Marketing,2024-03,2024-03-04/2024-03-10,17,Sunday,True
+EVT-0424,search,mfa setup,FIN-015,Technical Support,Finance,2024-02-16 08:07:00,422,Desktop,Operations,2024-02,2024-02-12/2024-02-18,8,Friday,False
+EVT-0425,download,gst filing,HR-006,Technical Support,HR Policies,2024-03-12 09:35:00,239,Desktop,Finance,2024-03,2024-03-11/2024-03-17,9,Tuesday,False
+EVT-0426,search,appraisal,TRN-010,Technical Support,Training Materials,2024-04-06 17:55:00,244,Desktop,Finance,2024-04,2024-04-01/2024-04-07,17,Saturday,True
+EVT-0427,download,laptop slow,OPS-015,Admin,Operations,2024-02-05 08:04:00,411,Desktop,Operations,2024-02,2024-02-05/2024-02-11,8,Monday,False
+EVT-0428,search,code of conduct,TRN-005,HR Team,Training Materials,2024-03-27 16:57:00,329,Mobile,Marketing,2024-03,2024-03-25/2024-03-31,16,Wednesday,False
+EVT-0429,search,,OPS-003,Admin,Operations,2024-01-12 09:25:00,213,Desktop,HR,2024-01,2024-01-08/2024-01-14,9,Friday,False
+EVT-0430,download,,IT-002,Author,IT Support,2024-03-04 10:55:00,239,Tablet,Sales,2024-03,2024-03-04/2024-03-10,10,Monday,False
+EVT-0431,bookmark,leave policy,IT-018,HR Team,IT Support,2024-01-17 15:22:00,460,Mobile,Sales,2024-01,2024-01-15/2024-01-21,15,Wednesday,False
+EVT-0432,download,,HR-003,Employee,HR Policies,2024-04-12 11:53:00,562,Desktop,Operations,2024-04,2024-04-08/2024-04-14,11,Friday,False
+EVT-0433,download,teams installation,INF-004,Technical Support,Infrastructure,2024-03-30 16:53:00,591,Mobile,Operations,2024-03,2024-03-25/2024-03-31,16,Saturday,True
+EVT-0434,view,backup procedure,TRN-013,Reviewer,Training Materials,2024-01-22 12:14:00,525,Desktop,Finance,2024-01,2024-01-22/2024-01-28,12,Monday,False
+EVT-0435,search,,OPS-009,Reviewer,Operations,2024-02-28 10:39:00,194,Tablet,Finance,2024-02,2024-02-26/2024-03-03,10,Wednesday,False
+EVT-0436,view,,IT-003,Employee,IT Support,2024-01-06 13:36:00,159,Mobile,Finance,2024-01,2024-01-01/2024-01-07,13,Saturday,True
+EVT-0437,view,laptop slow,IT-004,Employee,IT Support,2024-03-26 13:22:00,181,Desktop,Operations,2024-03,2024-03-25/2024-03-31,13,Tuesday,False
+EVT-0438,download,,IT-001,Employee,IT Support,2024-02-21 15:49:00,178,Mobile,Finance,2024-02,2024-02-19/2024-02-25,15,Wednesday,False
+EVT-0439,download,expense reimbursement,HR-001,Reviewer,HR Policies,2024-03-01 12:48:00,180,Tablet,Sales,2024-03,2024-02-26/2024-03-03,12,Friday,False
+EVT-0440,search,disaster recovery,INF-004,Employee,Infrastructure,2024-01-18 18:35:00,149,Desktop,HR,2024-01,2024-01-15/2024-01-21,18,Thursday,False
+EVT-0441,view,payroll,TRN-020,Employee,Training Materials,2024-02-11 08:38:00,229,Tablet,Marketing,2024-02,2024-02-05/2024-02-11,8,Sunday,True
+EVT-0442,download,,OPS-001,Employee,Operations,2024-03-09 15:43:00,119,Tablet,Operations,2024-03,2024-03-04/2024-03-10,15,Saturday,True
+EVT-0443,download,outlook not syncing,TRN-003,HR Team,Training Materials,2024-01-08 18:23:00,437,Desktop,Sales,2024-01,2024-01-08/2024-01-14,18,Monday,False
+EVT-0444,bookmark,vendor invoice,INF-008,Reviewer,Infrastructure,2024-02-14 13:19:00,486,Tablet,HR,2024-02,2024-02-12/2024-02-18,13,Wednesday,False
+EVT-0445,bookmark,outlook not syncing,FIN-014,Admin,Finance,2024-04-12 15:18:00,197,Mobile,Sales,2024-04,2024-04-08/2024-04-14,15,Friday,False
+EVT-0446,search,,HR-018,Reviewer,HR Policies,2024-03-01 16:21:00,97,Tablet,Engineering,2024-03,2024-02-26/2024-03-03,16,Friday,False
+EVT-0447,search,payroll,HR-012,Reviewer,HR Policies,2024-02-23 10:35:00,503,Tablet,Engineering,2024-02,2024-02-19/2024-02-25,10,Friday,False
+EVT-0448,view,expense reimbursement,IT-006,Reviewer,IT Support,2024-03-11 15:02:00,339,Tablet,Finance,2024-03,2024-03-11/2024-03-17,15,Monday,False
+EVT-0449,bookmark,,TRN-012,Employee,Training Materials,2024-01-20 12:19:00,513,Desktop,Sales,2024-01,2024-01-15/2024-01-21,12,Saturday,True
+EVT-0450,download,incident management,OPS-015,Admin,Operations,2024-03-29 18:15:00,59,Desktop,Engineering,2024-03,2024-03-25/2024-03-31,18,Friday,False
+EVT-0451,search,wfh policy,TRN-004,Reviewer,Training Materials,2024-03-15 15:36:00,476,Desktop,Sales,2024-03,2024-03-11/2024-03-17,15,Friday,False
+EVT-0452,search,incident management,TRN-001,Technical Support,Training Materials,2024-03-14 08:54:00,295,Desktop,Marketing,2024-03,2024-03-11/2024-03-17,8,Thursday,False
+EVT-0453,download,vpn not working,HR-019,Technical Support,HR Policies,2024-01-18 13:10:00,84,Desktop,Finance,2024-01,2024-01-15/2024-01-21,13,Thursday,False
+EVT-0454,download,,FIN-002,Reviewer,Finance,2024-03-08 18:59:00,108,Tablet,IT,2024-03,2024-03-04/2024-03-10,18,Friday,False
+EVT-0455,view,recruitment process,FIN-001,HR Team,Finance,2024-04-06 10:34:00,360,Desktop,Engineering,2024-04,2024-04-01/2024-04-07,10,Saturday,True
+EVT-0456,download,,OPS-003,Technical Support,Operations,2024-03-29 13:06:00,577,Tablet,Finance,2024-03,2024-03-25/2024-03-31,13,Friday,False
+EVT-0457,view,expense reimbursement,HR-002,Reviewer,HR Policies,2024-04-09 15:26:00,378,Desktop,HR,2024-04,2024-04-08/2024-04-14,15,Tuesday,False
+EVT-0458,view,outlook not syncing,HR-020,HR Team,HR Policies,2024-03-19 16:54:00,574,Tablet,Sales,2024-03,2024-03-18/2024-03-24,16,Tuesday,False
+EVT-0459,search,recruitment process,OPS-003,Employee,Operations,2024-01-15 10:59:00,47,Mobile,Finance,2024-01,2024-01-15/2024-01-21,10,Monday,False
+EVT-0460,download,,FIN-009,Admin,Finance,2024-03-17 16:48:00,380,Desktop,Sales,2024-03,2024-03-11/2024-03-17,16,Sunday,True
+EVT-0461,search,,HR-004,Technical Support,HR Policies,2024-01-19 11:19:00,158,Desktop,IT,2024-01,2024-01-15/2024-01-21,11,Friday,False
+EVT-0462,search,,INF-015,Admin,Infrastructure,2024-04-06 14:02:00,231,Desktop,HR,2024-04,2024-04-01/2024-04-07,14,Saturday,True
+EVT-0463,search,incident management,TRN-006,Reviewer,Training Materials,2024-01-06 09:19:00,40,Desktop,Engineering,2024-01,2024-01-01/2024-01-07,9,Saturday,True
+EVT-0464,view,onboarding checklist,OPS-018,Author,Operations,2024-01-24 18:22:00,59,Desktop,IT,2024-01,2024-01-22/2024-01-28,18,Wednesday,False
+EVT-0465,download,server down,IT-016,HR Team,IT Support,2024-04-09 17:15:00,547,Tablet,HR,2024-04,2024-04-08/2024-04-14,17,Tuesday,False
+EVT-0466,search,onboarding checklist,OPS-005,Technical Support,Operations,2024-01-25 12:10:00,580,Desktop,Sales,2024-01,2024-01-22/2024-01-28,12,Thursday,False
+EVT-0467,view,onboarding checklist,OPS-019,Technical Support,Operations,2024-03-01 13:44:00,219,Mobile,Sales,2024-03,2024-02-26/2024-03-03,13,Friday,False
+EVT-0468,download,onboarding checklist,IT-004,Admin,IT Support,2024-01-28 16:14:00,447,Desktop,Engineering,2024-01,2024-01-22/2024-01-28,16,Sunday,True
+EVT-0469,bookmark,,HR-016,Author,HR Policies,2024-03-04 13:45:00,325,Tablet,Sales,2024-03,2024-03-04/2024-03-10,13,Monday,False
+EVT-0470,download,vpn not working,HR-011,Admin,HR Policies,2024-02-06 15:38:00,349,Mobile,IT,2024-02,2024-02-05/2024-02-11,15,Tuesday,False
+EVT-0471,download,security training,INF-013,Admin,Infrastructure,2024-01-25 09:57:00,517,Desktop,IT,2024-01,2024-01-22/2024-01-28,9,Thursday,False
+EVT-0472,bookmark,leave policy,FIN-007,Admin,Finance,2024-02-26 16:42:00,117,Desktop,IT,2024-02,2024-02-26/2024-03-03,16,Monday,False
+EVT-0473,search,payroll,INF-012,Author,Infrastructure,2024-01-09 13:12:00,376,Desktop,Marketing,2024-01,2024-01-08/2024-01-14,13,Tuesday,False
+EVT-0474,view,payroll,HR-016,Technical Support,HR Policies,2024-03-04 12:48:00,309,Mobile,Finance,2024-03,2024-03-04/2024-03-10,12,Monday,False
+EVT-0475,bookmark,code of conduct,FIN-006,HR Team,Finance,2024-02-05 10:49:00,495,Desktop,HR,2024-02,2024-02-05/2024-02-11,10,Monday,False
+EVT-0476,bookmark,,TRN-003,Author,Training Materials,2024-01-04 09:47:00,84,Desktop,Operations,2024-01,2024-01-01/2024-01-07,9,Thursday,False
+EVT-0477,view,incident management,HR-004,Technical Support,HR Policies,2024-02-11 10:19:00,128,Desktop,Sales,2024-02,2024-02-05/2024-02-11,10,Sunday,True
+EVT-0478,bookmark,recruitment process,TRN-007,Author,Training Materials,2024-02-07 18:31:00,532,Tablet,Finance,2024-02,2024-02-05/2024-02-11,18,Wednesday,False
+EVT-0479,search,security training,INF-004,Employee,Infrastructure,2024-02-25 09:24:00,490,Desktop,Engineering,2024-02,2024-02-19/2024-02-25,9,Sunday,True
+EVT-0480,bookmark,,INF-017,Author,Infrastructure,2024-03-12 18:55:00,340,Desktop,Operations,2024-03,2024-03-11/2024-03-17,18,Tuesday,False
+EVT-0481,download,vendor invoice,HR-018,Admin,HR Policies,2024-04-07 09:36:00,532,Tablet,Sales,2024-04,2024-04-01/2024-04-07,9,Sunday,True
+EVT-0482,bookmark,security training,TRN-014,Author,Training Materials,2024-03-05 08:25:00,299,Mobile,Marketing,2024-03,2024-03-04/2024-03-10,8,Tuesday,False
+EVT-0483,download,payroll,TRN-019,Reviewer,Training Materials,2024-02-11 08:01:00,76,Desktop,Engineering,2024-02,2024-02-05/2024-02-11,8,Sunday,True
+EVT-0484,search,laptop slow,INF-005,Technical Support,Infrastructure,2024-02-13 14:06:00,468,Desktop,Finance,2024-02,2024-02-12/2024-02-18,14,Tuesday,False
+EVT-0485,search,vendor invoice,INF-005,Author,Infrastructure,2024-01-31 18:19:00,116,Desktop,Engineering,2024-01,2024-01-29/2024-02-04,18,Wednesday,False
+EVT-0486,download,,HR-015,HR Team,HR Policies,2024-02-11 08:29:00,462,Tablet,Marketing,2024-02,2024-02-05/2024-02-11,8,Sunday,True
+EVT-0487,search,vendor invoice,IT-015,HR Team,IT Support,2024-01-03 13:24:00,429,Desktop,Marketing,2024-01,2024-01-01/2024-01-07,13,Wednesday,False
+EVT-0488,bookmark,,OPS-004,Technical Support,Operations,2024-01-27 13:31:00,544,Desktop,IT,2024-01,2024-01-22/2024-01-28,13,Saturday,True
+EVT-0489,download,gst filing,IT-019,Author,IT Support,2024-03-04 18:54:00,107,Tablet,IT,2024-03,2024-03-04/2024-03-10,18,Monday,False
+EVT-0490,search,,IT-014,HR Team,IT Support,2024-02-21 11:39:00,124,Tablet,HR,2024-02,2024-02-19/2024-02-25,11,Wednesday,False
+EVT-0491,download,,INF-004,HR Team,Infrastructure,2024-03-01 14:13:00,385,Desktop,Sales,2024-03,2024-02-26/2024-03-03,14,Friday,False
+EVT-0492,download,backup procedure,TRN-005,HR Team,Training Materials,2024-02-10 11:26:00,441,Desktop,Marketing,2024-02,2024-02-05/2024-02-11,11,Saturday,True
+EVT-0493,view,performance review,INF-019,Technical Support,Infrastructure,2024-03-31 16:55:00,221,Tablet,Operations,2024-03,2024-03-25/2024-03-31,16,Sunday,True
+EVT-0494,bookmark,,FIN-005,Technical Support,Finance,2024-03-09 17:54:00,474,Tablet,Sales,2024-03,2024-03-04/2024-03-10,17,Saturday,True
+EVT-0495,view,budget template,HR-008,Author,HR Policies,2024-01-31 10:47:00,337,Mobile,Operations,2024-01,2024-01-29/2024-02-04,10,Wednesday,False
+EVT-0496,search,mfa setup,OPS-011,Admin,Operations,2024-02-04 12:41:00,194,Desktop,Sales,2024-02,2024-01-29/2024-02-04,12,Sunday,True
+EVT-0497,bookmark,,IT-011,Author,IT Support,2024-01-25 08:15:00,347,Mobile,Operations,2024-01,2024-01-22/2024-01-28,8,Thursday,False
+EVT-0498,bookmark,security training,INF-016,Employee,Infrastructure,2024-01-26 10:17:00,169,Desktop,Finance,2024-01,2024-01-22/2024-01-28,10,Friday,False
+EVT-0499,view,wfh policy,FIN-005,Employee,Finance,2024-04-02 15:50:00,50,Desktop,Engineering,2024-04,2024-04-01/2024-04-07,15,Tuesday,False
+EVT-0500,download,password reset,INF-001,Admin,Infrastructure,2024-02-16 18:42:00,122,Mobile,Engineering,2024-02,2024-02-12/2024-02-18,18,Friday,False

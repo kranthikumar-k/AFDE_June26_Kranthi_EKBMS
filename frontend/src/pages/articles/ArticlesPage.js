@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useParams, useNavigate } from 'react-router-dom';
-import { articleAPI, categoryAPI, tagAPI } from '../../services/api';
+import { articleAPI, categoryAPI, commentAPI } from '../../services/api';
 import { useAuth } from '../../context/AuthContext';
 import toast from 'react-hot-toast';
 
 const TYPE_COLORS = { technical:'blue', hr_policy:'green', sop:'amber', training:'purple', onboarding:'red', faq:'gray', troubleshooting:'amber', product_manual:'blue', internal_process:'gray', general:'gray' };
-const typeBadge = (t) => <span className={`badge badge-${TYPE_COLORS[t]||'gray'}`}>{t?.replace(/_/g,' ')}</span>;
+const typeBadge   = (t) => <span className={`badge badge-${TYPE_COLORS[t]||'gray'}`}>{t?.replace(/_/g,' ')}</span>;
 const statusBadge = (s) => <span className={`badge badge-${s}`}>{s?.replace(/_/g,' ')}</span>;
 
 // ══════════════════════════════════════════════════════════════
@@ -116,14 +116,17 @@ export function ArticlesPage() {
 export function ArticleDetail() {
   const { id }    = useParams();
   const navigate  = useNavigate();
-  const { user, isAuthor, isReviewer } = useAuth();
-  const [article, setArticle] = useState(null);
-  const [loading, setLoading] = useState(true);
-  const [comment, setComment] = useState('');
+  const { user, isAuthor, isReviewer, isAdmin } = useAuth();
+  const [article,    setArticle]    = useState(null);
+  const [loading,    setLoading]    = useState(true);
+  const [comment,    setComment]    = useState('');
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(()=>{
-    articleAPI.getOne(id).then(r=>setArticle(r.data.data.article)).catch(()=>navigate('/articles')).finally(()=>setLoading(false));
+    articleAPI.getOne(id)
+      .then(r => setArticle(r.data.data.article))
+      .catch(()=> navigate('/articles'))
+      .finally(()=> setLoading(false));
   }, [id]);
 
   const handleSubmit = async (e) => {
@@ -131,8 +134,8 @@ export function ArticleDetail() {
     if (!comment.trim()) return;
     setSubmitting(true);
     try {
-      const { data } = await (await import('../../services/api')).commentAPI.create({ article_id: id, content: comment });
-      setArticle(prev=>({...prev, comments:[...(prev.comments||[]), data.data.comment]}));
+      const { data } = await commentAPI.create({ article_id: id, content: comment });
+      setArticle(prev => ({...prev, comments:[...(prev.comments||[]), data.data.comment]}));
       setComment('');
       toast.success('Comment posted.');
     } catch { toast.error('Failed to post comment.'); }
@@ -143,7 +146,7 @@ export function ArticleDetail() {
     try {
       await articleAPI.submit(id);
       toast.success('Article submitted for review!');
-      setArticle(prev=>({...prev, status:'pending_approval'}));
+      setArticle(prev => ({...prev, status:'pending_approval'}));
     } catch(e) { toast.error(e.response?.data?.message || 'Failed to submit.'); }
   };
 
@@ -187,7 +190,7 @@ export function ArticleDetail() {
             {article.author_id === user?.id && article.status === 'draft' && (
               <button className="btn btn-accent btn-sm" onClick={handleSubmitForReview}>Submit for Review</button>
             )}
-            {(article.author_id === user?.id || isAdmin?.()) && (
+            {(article.author_id === user?.id || isAdmin()) && (
               <Link to={`/articles/${id}/edit`} className="btn btn-outline btn-sm">Edit</Link>
             )}
           </div>
@@ -257,12 +260,12 @@ export function ArticleDetail() {
 // ARTICLE EDITOR
 // ══════════════════════════════════════════════════════════════
 export function ArticleEditor() {
-  const { id }    = useParams();
-  const navigate  = useNavigate();
-  const isEdit    = Boolean(id);
+  const { id }   = useParams();
+  const navigate = useNavigate();
+  const isEdit   = Boolean(id);
   const [categories, setCategories] = useState([]);
-  const [saving,  setSaving]  = useState(false);
-  const [form,    setForm]    = useState({
+  const [saving,     setSaving]     = useState(false);
+  const [form,       setForm]       = useState({
     title:'', summary:'', content:'', category_id:'', article_type:'general',
     tags:'', is_featured:false, allow_comments:true, seo_keywords:'',
   });
@@ -310,7 +313,6 @@ export function ArticleEditor() {
       </div>
 
       <div className="grid-2" style={{ alignItems:'start' }}>
-        {/* Left column - main content */}
         <div style={{ gridColumn:'1/3' }}>
           <div className="card" style={{ marginBottom:20 }}>
             <div className="form-group">
@@ -329,7 +331,6 @@ export function ArticleEditor() {
           </div>
         </div>
 
-        {/* Meta panel */}
         <div>
           <div className="card" style={{ marginBottom:16 }}>
             <div className="card-title" style={{ marginBottom:16 }}>Article Settings</div>
@@ -368,7 +369,7 @@ export function ArticleEditor() {
             <div className="card-title" style={{ marginBottom:12 }}>Publish</div>
             <p style={{ fontSize:'.8rem', color:'var(--text-muted)', marginBottom:16 }}>Save as draft to continue editing, or submit for review to publish.</p>
             <button className="btn btn-outline w-full" style={{ marginBottom:8 }} onClick={()=>save('draft')} disabled={saving}>💾 Save as Draft</button>
-            <button className="btn btn-success w-full" onClick={()=>{ save('draft').then(()=>{}); toast('Draft saved. Use "Submit for Review" from article view.'); }} disabled={saving}>📤 Save & Submit for Review</button>
+            <button className="btn btn-success w-full" onClick={()=>save('draft')} disabled={saving}>📤 Save & Submit for Review</button>
           </div>
         </div>
       </div>

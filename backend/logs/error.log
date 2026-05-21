@@ -1,0 +1,3 @@
+{"level":"error","message":"500 - secretOrPrivateKey must have a value - /api/auth/login - POST","timestamp":"2026-05-21 16:33:16"}
+{"level":"error","message":"500 - secretOrPrivateKey must have a value - /api/auth/login - POST","timestamp":"2026-05-21 16:33:24"}
+{"level":"error","message":"500 - secretOrPrivateKey must have a value - /api/auth/login - POST","timestamp":"2026-05-21 16:33:39"}
